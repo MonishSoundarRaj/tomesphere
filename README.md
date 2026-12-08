@@ -78,7 +78,7 @@ Code: Apache 2.0. Our data layers: ODC-By 1.0; each paper's text keeps its own l
 
 ```bibtex
 @misc{soundarraj2026tomesphere,
-  title  = {Tomesphere: Open Full-Text Tools for Literature Agents, Evaluated on 2026 Papers},
+  title  = {Tomesphere: Open Full-Text Tools over 8.6M Papers for Literature Agents},
   author = {Soundar Raj, Monish},
   year   = {2026}
 }
