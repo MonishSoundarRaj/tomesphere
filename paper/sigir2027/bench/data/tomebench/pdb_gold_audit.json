@@ -1,0 +1,630 @@
+{
+"pdb-7KI0": {
+"PMC13220265": "strict",
+"PMC13229714": "strict"
+},
+"pdb-3V99": {
+"PMC12938539": "strict",
+"PMC12944300": "strict",
+"PMC12988582": "strict",
+"PMC13014066": "strict",
+"PMC13032999": "strict",
+"PMC13201396": "strict"
+},
+"pdb-3OS5": {
+"PMC12971700": "strict",
+"PMC13207899": "strict"
+},
+"pdb-1H30": {
+"PMC12923136": "none",
+"PMC13052989": "none"
+},
+"pdb-4LU5": {
+"PMC12808477": "none",
+"PMC12910374": "strict"
+},
+"pdb-9FQW": {
+"PMC13022406": "strict",
+"PMC13194723": "strict"
+},
+"pdb-7E2Z": {
+"PMC12900074": "strict",
+"PMC13210115": "strict"
+},
+"pdb-2VPZ": {
+"PMC12949373": "strict",
+"PMC13059093": "strict"
+},
+"pdb-6BBF": {
+"PMC12893689": "strict",
+"PMC13160330": "strict"
+},
+"pdb-7EO4": {
+"PMC13089896": "strict",
+"PMC13116541": "strict"
+},
+"pdb-6KZB": {
+"PMC12953212": "strict",
+"PMC13026756": "none"
+},
+"pdb-1Q42": {
+"PMC12952785": "none",
+"PMC12987713": "none"
+},
+"pdb-1FX8": {
+"PMC12803511": "strict",
+"PMC12839012": "strict"
+},
+"pdb-3CS1": {
+"PMC13086574": "strict",
+"PMC13118405": "none"
+},
+"pdb-3ANZ": {
+"PMC12794805": "strict",
+"PMC13116651": "strict"
+},
+"pdb-1A3N": {
+"PMC12864254": "strict",
+"PMC12958723": "strict"
+},
+"pdb-3HOK": {
+"PMC13040295": "strict",
+"PMC13152971": "strict"
+},
+"pdb-3UYS": {
+"PMC12838891": "strict",
+"PMC13116340": "strict"
+},
+"pdb-2VSM": {
+"10.64898/2026.05.01.722168": "strict",
+"PMC13020074": "strict",
+"PMC13174375": "strict"
+},
+"pdb-8RI2": {
+"PMC13065923": "strict",
+"PMC13115701": "strict"
+},
+"pdb-1KGP": {
+"PMC12888390": "none",
+"PMC12932679": "none"
+},
+"pdb-3PDI": {
+"PMC13031127": "strict",
+"PMC13128457": "strict"
+},
+"pdb-1AX8": {
+"PMC12848970": "strict",
+"PMC13054474": "strict",
+"PMC13111271": "strict"
+},
+"pdb-4XWH": {
+"10.64898/2026.03.15.711892": "strict",
+"PMC12938346": "strict",
+"PMC13207710": "strict"
+},
+"pdb-3RD5": {
+"PMC12899252": "none",
+"PMC12938138": "loose"
+},
+"pdb-1A3K": {
+"10.64898/2026.02.05.704096": "strict",
+"PMC12889656": "strict",
+"PMC13114193": "strict"
+},
+"pdb-1ETH": {
+"PMC13163611": "strict",
+"PMC13186890": "strict"
+},
+"pdb-3NMQ": {
+"PMC12845407": "strict",
+"PMC13115042": "strict"
+},
+"pdb-6OJZ": {
+"10.64898/2026.02.06.704419": "strict",
+"PMC12889669": "strict",
+"PMC13142100": "strict"
+},
+"pdb-5DQ8": {
+"10.64898/2026.01.09.698724": "strict",
+"PMC12803072": "strict",
+"PMC12856895": "none"
+},
+"pdb-9AXU": {
+"10.64898/2026.03.21.713407": "strict",
+"PMC12707130": "strict",
+"PMC13041879": "strict"
+},
+"pdb-5NJ8": {
+"PMC12781171": "strict",
+"PMC12785505": "strict",
+"PMC13095570": "strict",
+"PMC13215796": "strict"
+},
+"pdb-3ASP": {
+"PMC12904431": "none",
+"PMC13157491": "none"
+},
+"pdb-8R1J": {
+"PMC12829568": "strict",
+"PMC12905184": "strict"
+},
+"pdb-3MPA": {
+"PMC12786723": "none",
+"PMC13194613": "none"
+},
+"pdb-1OHW": {
+"PMC12943239": "strict",
+"PMC13040323": "strict"
+},
+"pdb-2FG0": {
+"PMC12899252": "none",
+"PMC12938138": "none"
+},
+"pdb-8J62": {
+"PMC12846688": "strict",
+"PMC13030881": "strict"
+},
+"pdb-1W51": {
+"PMC13062044": "strict",
+"PMC13117457": "strict"
+},
+"pdb-6BBG": {
+"PMC12893689": "strict",
+"PMC13160330": "strict"
+},
+"pdb-6CV0": {
+"PMC12907510": "strict",
+"PMC12927963": "strict",
+"PMC13061240": "none",
+"PMC13140183": "strict"
+},
+"pdb-4TWO": {
+"PMC12957308": "none",
+"PMC13086721": "none",
+"PMC13133380": "none",
+"PMC13186890": "none"
+},
+"pdb-1LML": {
+"PMC12802534": "strict",
+"PMC13028932": "strict",
+"PMC13040372": "strict"
+},
+"pdb-1W0E": {
+"PMC12848949": "strict",
+"PMC13067394": "strict",
+"PMC13100982": "strict",
+"PMC13196743": "strict"
+},
+"pdb-4Y72": {
+"PMC12926945": "none",
+"PMC12979728": "strict",
+"PMC13076678": "strict",
+"PMC13095248": "none"
+},
+"pdb-2A79": {
+"PMC12894229": "strict",
+"PMC12923043": "strict",
+"PMC13113911": "strict"
+},
+"pdb-5I9B": {
+"PMC12844703": "strict",
+"PMC13028633": "strict",
+"PMC13075696": "strict",
+"PMC13139193": "strict"
+},
+"pdb-4L23": {
+"PMC12827131": "strict",
+"PMC12917617": "strict",
+"PMC12943595": "strict",
+"PMC13110364": "strict",
+"PMC13186842": "strict"
+},
+"pdb-5SEM": {
+"PMC12905177": "none",
+"PMC12930960": "none",
+"PMC12972423": "none"
+},
+"pdb-7RFS": {
+"PMC12848695": "strict",
+"PMC12956105": "strict",
+"PMC13018305": "strict",
+"PMC13133898": "none"
+},
+"pdb-1JV2": {
+"10.64898/2026.02.05.704096": "strict",
+"PMC12889656": "strict",
+"PMC13114193": "strict",
+"PMC13208053": "strict",
+"PMC13210759": "strict"
+},
+"pdb-2G12": {
+"PMC12956603": "none",
+"PMC13006106": "none",
+"PMC13007372": "none",
+"PMC13111375": "none"
+},
+"pdb-1P31": {
+"PMC12930682": "none",
+"PMC12948724": "none",
+"PMC12996149": "strict",
+"PMC13225533": "none"
+},
+"pdb-4ASE": {
+"PMC12757938": "strict",
+"PMC12839852": "strict",
+"PMC12854617": "strict",
+"PMC13209961": "strict"
+},
+"pdb-1MAP": {
+"PMC13091146": "none",
+"PMC13124949": "none",
+"PMC13133962": "none"
+},
+"pdb-2OV5": {
+"PMC12953870": "strict",
+"PMC13086752": "strict",
+"PMC13161196": "strict"
+},
+"pdb-3AJ7": {
+"PMC12862097": "strict",
+"PMC13163793": "strict",
+"PMC13200251": "strict"
+},
+"pdb-6A93": {
+"PMC13095248": "none",
+"PMC13113705": "strict",
+"PMC13122638": "strict"
+},
+"pdb-1AQD": {
+"PMC12812874": "strict",
+"PMC12882445": "loose",
+"PMC12890581": "strict",
+"PMC13143567": "strict"
+},
+"pdb-4KIK": {
+"PMC12845310": "strict",
+"PMC12899999": "strict",
+"PMC12909491": "strict",
+"PMC13115701": "strict",
+"PMC13203723": "strict",
+"PMC13204500": "strict",
+"PMC13204732": "strict",
+"PMC13209270": "strict"
+},
+"pdb-5FSA": {
+"PMC12805374": "strict",
+"PMC12935287": "strict",
+"PMC13104969": "none",
+"PMC13125486": "strict",
+"PMC13184180": "none"
+},
+"pdb-3FIG": {
+"PMC12796362": "none",
+"PMC12917388": "none",
+"PMC13152971": "loose"
+},
+"pdb-4QTA": {
+"PMC12847285": "strict",
+"PMC12929582": "strict",
+"PMC13164502": "strict"
+},
+"pdb-2RAW": {
+"PMC12875215": "none",
+"PMC13052100": "none",
+"PMC13056571": "none"
+},
+"pdb-4UUJ": {
+"PMC12800905": "strict",
+"PMC12830868": "strict",
+"PMC13128989": "strict"
+},
+"pdb-5HEX": {
+"PMC12880750": "none",
+"PMC12912690": "none",
+"PMC12919160": "none"
+},
+"pdb-2C9V": {
+"PMC12829469": "strict",
+"PMC12945668": "none",
+"PMC13114021": "strict"
+},
+"pdb-2BEG": {
+"PMC12903005": "strict",
+"PMC12994587": "strict",
+"PMC13028855": "strict",
+"PMC13062044": "strict"
+},
+"pdb-5L2S": {
+"PMC12782380": "strict",
+"PMC12899471": "strict",
+"PMC13075696": "strict",
+"PMC13118760": "strict"
+},
+"pdb-5EQB": {
+"PMC13041361": "strict",
+"PMC13188917": "strict",
+"PMC13190914": "strict"
+},
+"pdb-5PER": {
+"PMC12988191": "none",
+"PMC13061798": "none",
+"PMC13186964": "none"
+},
+"pdb-7RPZ": {
+"2603.22274": "strict",
+"PMC12851494": "strict",
+"PMC12891233": "strict",
+"PMC12905138": "strict",
+"PMC13209736": "strict",
+"PMC13219992": "strict"
+},
+"pdb-4JF4": {
+"PMC13030396": "loose",
+"PMC13041389": "strict",
+"PMC13086752": "strict"
+},
+"pdb-1DGF": {
+"PMC12827186": "strict",
+"PMC13114021": "strict",
+"PMC13125485": "strict"
+},
+"pdb-4RAW": {
+"PMC12875215": "none",
+"PMC13056571": "none",
+"PMC13128441": "none"
+},
+"pdb-4DKL": {
+"PMC12910667": "strict",
+"PMC12951310": "none",
+"PMC13036161": "strict",
+"PMC13113911": "strict",
+"PMC13123355": "strict",
+"PMC13195661": "strict"
+},
+"pdb-8TQD": {
+"PMC12759265": "none",
+"PMC12894414": "none",
+"PMC12946048": "strict",
+"PMC12970217": "none",
+"PMC13106157": "strict",
+"PMC13111326": "strict"
+},
+"pdb-4EKL": {
+"10.64898/2026.05.07.723528": "strict",
+"PMC12827101": "none",
+"PMC12894414": "none",
+"PMC12986586": "strict",
+"PMC13025876": "strict",
+"PMC13160422": "strict",
+"PMC13204426": "strict",
+"PMC13208598": "strict"
+},
+"pdb-7X10": {
+"PMC12857549": "none",
+"PMC12904254": "none",
+"PMC13034570": "loose",
+"PMC13106428": "none",
+"PMC13179062": "none"
+},
+"pdb-2C11": {
+"PMC12784611": "none",
+"PMC12819820": "none",
+"PMC12963926": "none",
+"PMC13140183": "none",
+"PMC13144609": "none",
+"PMC13155146": "none",
+"PMC13158186": "none"
+},
+"pdb-6FIG": {
+"PMC12917388": "none",
+"PMC12934225": "none",
+"PMC12952785": "none",
+"PMC13092674": "loose",
+"PMC13125568": "loose",
+"PMC13216323": "none"
+},
+"pdb-1AO6": {
+"10.64898/2026.02.12.26346123": "strict",
+"PMC12757918": "strict",
+"PMC12786723": "strict",
+"PMC12813090": "strict",
+"PMC12864254": "strict",
+"PMC12944529": "strict",
+"PMC12961235": "strict",
+"PMC13088744": "strict",
+"PMC13150059": "strict",
+"PMC13152983": "strict",
+"PMC13165269": "strict"
+},
+"pdb-5TWO": {
+"PMC12796469": "none",
+"PMC12946266": "none",
+"PMC12992068": "none",
+"PMC13086721": "none",
+"PMC13133380": "none",
+"PMC13221419": "none"
+},
+"pdb-1AND": {
+"PMC12782153": "none",
+"PMC12808767": "none",
+"PMC12847285": "none",
+"PMC12967536": "none",
+"PMC13020973": "none",
+"PMC13065029": "none",
+"PMC13160911": "none",
+"PMC13199839": "none"
+},
+"pdb-2Y9X": {
+"PMC12839123": "strict",
+"PMC12899738": "strict",
+"PMC12917734": "strict",
+"PMC12927919": "strict",
+"PMC12984474": "strict",
+"PMC13025830": "strict",
+"PMC13073556": "strict",
+"PMC13093297": "strict",
+"PMC13119774": "strict",
+"PMC13121392": "strict"
+},
+"pdb-4G8A": {
+"10.64898/2026.01.07.698100": "strict",
+"PMC12812874": "strict",
+"PMC12868154": "strict",
+"PMC12909448": "strict",
+"PMC13046716": "strict",
+"PMC13065043": "strict",
+"PMC13066263": "strict",
+"PMC13072216": "strict",
+"PMC13077948": "strict",
+"PMC13125869": "strict",
+"PMC13135266": "strict",
+"PMC13164666": "strict",
+"PMC13218253": "strict",
+"PMC13227647": "strict"
+},
+"pdb-6M0J": {
+"10.64898/2026.01.14.699067": "strict",
+"10.64898/2026.04.14.26350918": "strict",
+"PMC12871252": "strict",
+"PMC12872407": "strict",
+"PMC12930092": "strict",
+"PMC12963565": "strict",
+"PMC13010742": "strict",
+"PMC13017958": "strict",
+"PMC13029211": "strict",
+"PMC13044406": "strict",
+"PMC13044517": "strict",
+"PMC13056569": "strict",
+"PMC13057188": "strict",
+"PMC13118358": "strict",
+"PMC13120701": "strict",
+"PMC13132547": "strict",
+"PMC13150034": "strict",
+"PMC13183376": "strict"
+},
+"pdb-5HMC": {
+"PMC12864759": "loose",
+"PMC12923530": "strict",
+"PMC13078211": "loose",
+"PMC13116153": "none",
+"PMC13144531": "none",
+"PMC13151035": "none"
+},
+"pdb-7PZC": {
+"10.64898/2026.04.26.720791": "strict",
+"PMC12827243": "strict",
+"PMC12921273": "strict",
+"PMC12963795": "strict",
+"PMC13086942": "strict",
+"PMC13165299": "strict",
+"PMC13203723": "strict",
+"PMC13226650": "strict"
+},
+"pdb-3A4A": {
+"PMC12771563": "strict",
+"PMC12798990": "strict",
+"PMC12942901": "strict",
+"PMC13025970": "strict",
+"PMC13072966": "strict",
+"PMC13115018": "strict",
+"PMC13138695": "strict",
+"PMC13196204": "strict",
+"PMC13206772": "strict",
+"PMC13209448": "strict",
+"PMC13210871": "strict"
+},
+"pdb-4GV1": {
+"PMC12856895": "loose",
+"PMC12899471": "strict",
+"PMC12905004": "strict",
+"PMC13052329": "strict",
+"PMC13187692": "strict",
+"PMC13210371": "strict",
+"PMC13225543": "strict"
+},
+"pdb-2W3L": {
+"PMC12795817": "strict",
+"PMC12943584": "strict",
+"PMC13033344": "strict",
+"PMC13039548": "strict",
+"PMC13117457": "strict",
+"PMC13172610": "strict",
+"PMC13177221": "strict",
+"PMC13195423": "strict"
+},
+"pdb-7K00": {
+"10.64898/2026.03.05.706023": "strict",
+"PMC12862378": "strict",
+"PMC12869683": "strict",
+"PMC12885271": "strict",
+"PMC12933310": "strict",
+"PMC12991084": "strict",
+"PMC13042883": "strict",
+"PMC13063428": "strict"
+},
+"pdb-1RAW": {
+"PMC12893918": "none",
+"PMC13034864": "none",
+"PMC13050214": "none",
+"PMC13056571": "none",
+"PMC13128441": "none"
+},
+"pdb-2Z5X": {
+"PMC12860832": "strict",
+"PMC12885038": "strict",
+"PMC13023857": "strict",
+"PMC13029311": "strict",
+"PMC13071759": "strict",
+"PMC13114755": "strict",
+"PMC13116261": "strict",
+"PMC13164629": "strict"
+},
+"pdb-3TWO": {
+"PMC12963545": "none",
+"PMC13061835": "none",
+"PMC13077857": "none",
+"PMC13133380": "none",
+"PMC13186890": "none"
+},
+"pdb-4JSV": {
+"PMC12788648": "loose",
+"PMC12899471": "strict",
+"PMC12943584": "strict",
+"PMC13140927": "strict",
+"PMC13149249": "strict",
+"PMC13160422": "strict",
+"PMC13187692": "strict"
+},
+"pdb-1BNA": {
+"PMC12834094": "strict",
+"PMC12840864": "strict",
+"PMC12878713": "strict",
+"PMC12902866": "strict",
+"PMC12943978": "strict",
+"PMC12944352": "strict",
+"PMC12960781": "strict",
+"PMC12976370": "strict",
+"PMC12992605": "strict",
+"PMC13014259": "strict",
+"PMC13113181": "strict",
+"PMC13119235": "strict",
+"PMC13164960": "strict",
+"PMC13216970": "strict"
+},
+"pdb-5GWK": {
+"PMC12800168": "strict",
+"PMC13028858": "none",
+"PMC13073143": "strict",
+"PMC13075696": "strict",
+"PMC13113836": "strict",
+"PMC13140927": "strict",
+"PMC13210332": "strict"
+},
+"pdb-5IKQ": {
+"PMC12787455": "strict",
+"PMC12917594": "strict",
+"PMC13040295": "strict",
+"PMC13110330": "strict",
+"PMC13209074": "strict"
+}
+}
