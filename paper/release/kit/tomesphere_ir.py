@@ -8,7 +8,7 @@
     ds.docs_store().get("PMC4366811")
 
 Docs are read from the release's papers and summaries tables, local or on the Hugging Face Hub
-(TOMESPHERE_DATA, default hf://datasets/Leonickson/tomesphere-v2026.08). `text` is the title and the
+(TOMESPHERE_DATA, default hf://datasets/MonishSoundarRaj1/tomesphere-v2026.08). `text` is the title and the
 abstract where the paper's license allows it (all arXiv abstracts are CC0), else the title and our summary.
 """
 import os
@@ -18,7 +18,7 @@ import duckdb
 import ir_datasets
 from ir_datasets.formats import BaseDocs
 
-DATA = os.environ.get("TOMESPHERE_DATA", "hf://datasets/Leonickson/tomesphere-v2026.08")
+DATA = os.environ.get("TOMESPHERE_DATA", "hf://datasets/MonishSoundarRaj1/tomesphere-v2026.08")
 NAME = "tomesphere/v2026.08"
 
 
