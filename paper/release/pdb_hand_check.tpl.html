@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDB hand check</title>
+<style>
+:root { --bg:#fafaf8; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e3e2dc; --mark:#ffe27a;
+        --cue:#1f6feb; --yes:#1a7f37; --no:#cf222e; --unsure:#9a6700; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#161615; --card:#1f1f1d; --ink:#ecebe6; --muted:#a3a29b; --line:#34332f; --mark:#7a5d00;
+          --cue:#79b8ff; --yes:#3fb950; --no:#f85149; --unsure:#d29922; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 -apple-system, system-ui, sans-serif; }
+header { position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line);
+         padding:10px 16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+header h1 { font-size:16px; margin:0 8px 0 0; }
+#progress { color:var(--muted); font-variant-numeric:tabular-nums; }
+header .sp { flex:1; }
+button { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:6px;
+         padding:5px 12px; cursor:pointer; }
+main { max-width:860px; margin:0 auto; padding:12px 16px 80px; }
+.help { color:var(--muted); font-size:13px; margin:4px 0 14px; }
+.card { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px;
+        padding:12px 14px; margin:12px 0; }
+.card.focus { outline:2px solid var(--cue); }
+.card[data-a=yes] { border-left-color:var(--yes); } .card[data-a=no] { border-left-color:var(--no); }
+.card[data-a=unsure] { border-left-color:var(--unsure); }
+.top { display:flex; flex-wrap:wrap; gap:8px; align-items:baseline; }
+.n { color:var(--muted); font-variant-numeric:tabular-nums; }
+.code { font:600 17px ui-monospace, Menlo, monospace; }
+.tag { font-size:12px; color:var(--muted); border:1px solid var(--line); border-radius:10px; padding:0 7px; }
+.title { margin:2px 0 6px; } .title b { font-weight:600; }
+.meta { font-size:13px; color:var(--muted); margin-bottom:6px; } .meta a { color:var(--cue); }
+.ctx { white-space:pre-wrap; font:13px/1.45 ui-monospace, Menlo, monospace; background:var(--bg);
+       border:1px solid var(--line); border-radius:6px; padding:8px 10px; margin:6px 0; overflow-wrap:anywhere; }
+.hdr { font-size:12px; color:var(--muted); margin-top:6px; }
+mark { background:var(--mark); color:inherit; font-weight:700; padding:0 1px; }
+.cue { color:var(--cue); font-weight:600; }
+.row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:8px; }
+.row button.on[data-v=yes] { background:var(--yes); color:#fff; border-color:var(--yes); }
+.row button.on[data-v=no] { background:var(--no); color:#fff; border-color:var(--no); }
+.row button.on[data-v=unsure] { background:var(--unsure); color:#fff; border-color:var(--unsure); }
+.row input { flex:1; min-width:160px; font:inherit; padding:5px 8px; border:1px solid var(--line); border-radius:6px;
+             background:var(--bg); color:var(--ink); }
+h2 { font-size:15px; margin:26px 0 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>PDB hand check</h1>
+  <span id="progress"></span>
+  <span class="sp"></span>
+  <label><input type="checkbox" id="only"> only unmarked</label>
+  <button id="export">Export CSV</button>
+</header>
+<main>
+  <p class="help">For each item: does this paper cite the PDB entry (the code means that structure), or is the code a
+  false match (a figure label, antibody clone, gene band, word)? Keys: <b>y</b> cites, <b>n</b> false match,
+  <b>u</b> unsure, <b>j</b>/<b>k</b> next/previous. Marks save in this browser as you go; press Export CSV when done.</p>
+  <div id="list"></div>
+</main>
+<script>
+const ITEMS = /*ITEMS*/[];
+const KEY = "pdb-hand-check-v1";
+let marks = {};
+try { marks = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(marks)); } catch (e) {} };
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CUE = /(\bPDB\w*|Protein Data Bank|RCSB|wwPDB|rcsb\.org|accession)/gi;
+function hl(text, code) {
+  let s = esc(text).replace(CUE, '<span class="cue">$1</span>');
+  return s.replace(new RegExp(`(${code})`, "gi"), "<mark>$1</mark>");
+}
+const list = document.getElementById("list");
+let section = "";
+for (const it of ITEMS) {
+  if (it.section !== section) {
+    section = it.section;
+    const h = document.createElement("h2");
+    h.textContent = section === "A"
+      ? "A. Released PDB links (88 random: 30 kept for a nearby cue, 58 for a table or list)"
+      : "B. Registry gold papers with no PDB cue near the mention";
+    list.appendChild(h);
+  }
+  const m = marks[it.n] || {};
+  const d = document.createElement("div");
+  d.className = "card"; d.id = "c" + it.n; d.dataset.n = it.n; if (m.a) d.dataset.a = m.a;
+  d.innerHTML = `
+    <div class="top"><span class="n">#${it.n}</span><span class="code">${esc(it.code)}</span>
+      <span class="tag">${esc(it.kind)}</span><span class="tag">${it.mentions} mention${it.mentions === 1 ? "" : "s"}</span></div>
+    <div class="title"><b>PDB ${esc(it.code)}:</b> ${esc(it.title || "(title not found)")}</div>
+    <div class="meta">paper <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.paper)}</a></div>
+    ${it.contexts.map(c => `<div class="ctx">${hl(c.text, it.code)}</div>` +
+      (c.header ? `<div class="hdr">table header: ${hl(c.header, it.code)}</div>` : "")).join("")}
+    <div class="row">
+      <button data-v="yes">cites (y)</button><button data-v="no">false match (n)</button>
+      <button data-v="unsure">unsure (u)</button>
+      <input placeholder="note (optional)" value="${esc(m.note || "")}">
+    </div>`;
+  d.querySelectorAll("button").forEach(b => {
+    if (b.dataset.v === m.a) b.classList.add("on");
+    b.onclick = () => mark(it.n, b.dataset.v);
+  });
+  d.querySelector("input").oninput = e => { (marks[it.n] ||= {}).note = e.target.value; save(); };
+  d.onclick = () => focus(it.n, false);
+  list.appendChild(d);
+}
+let cur = null;
+function focus(n, scroll = true) {
+  document.querySelectorAll(".card.focus").forEach(c => c.classList.remove("focus"));
+  const c = document.getElementById("c" + n); if (!c) return;
+  cur = n; c.classList.add("focus");
+  if (scroll) c.scrollIntoView({block: "center", behavior: "smooth"});
+}
+function mark(n, v) {
+  (marks[n] ||= {}).a = v; save();
+  const c = document.getElementById("c" + n);
+  c.dataset.a = v;
+  c.querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  progress(); filter();
+  const next = ITEMS.find(i => i.n > n && !(marks[i.n] || {}).a) || ITEMS.find(i => !(marks[i.n] || {}).a);
+  if (next) focus(next.n);
+}
+function progress() {
+  const done = s => ITEMS.filter(i => i.section === s && (marks[i.n] || {}).a).length;
+  const tot = s => ITEMS.filter(i => i.section === s).length;
+  const no = ITEMS.filter(i => (marks[i.n] || {}).a === "no").length;
+  document.getElementById("progress").textContent =
+    `A ${done("A")}/${tot("A")} · B ${done("B")}/${tot("B")} · false matches so far: ${no}`;
+}
+const only = document.getElementById("only");
+function filter() {
+  for (const i of ITEMS) document.getElementById("c" + i.n).style.display =
+    only.checked && (marks[i.n] || {}).a ? "none" : "";
+}
+only.onchange = filter;
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" || e.metaKey || e.ctrlKey) return;
+  const k = e.key.toLowerCase();
+  if (cur === null) cur = ITEMS[0].n;
+  if (k === "y") mark(cur, "yes"); else if (k === "n") mark(cur, "no"); else if (k === "u") mark(cur, "unsure");
+  else if (k === "j" || k === "k") {
+    const idx = ITEMS.findIndex(i => i.n === cur) + (k === "j" ? 1 : -1);
+    if (ITEMS[idx]) focus(ITEMS[idx].n);
+  }
+});
+document.getElementById("export").onclick = () => {
+  const q = s => `"${String(s ?? "").replace(/"/g, '""')}"`;
+  const rows = [["n", "section", "kind", "paper", "code", "answer", "note"].join(",")].concat(
+    ITEMS.map(i => [i.n, i.section, i.kind, i.paper, i.code, (marks[i.n] || {}).a || "", (marks[i.n] || {}).note || ""]
+      .map(q).join(",")));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([rows.join("\n") + "\n"], {type: "text/csv"}));
+  a.download = "pdb_hand_check_results.csv"; a.click();
+};
+progress();
+const first = ITEMS.find(i => !(marks[i.n] || {}).a);
+if (first) focus(first.n, false);
+</script>
+</body>
+</html>

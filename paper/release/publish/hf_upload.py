@@ -34,7 +34,7 @@ card = card.replace("TODO/tomesphere-v2026.08", a.repo_id)
 if a.code_url:
     card = card.replace("code repository: TODO URL", f"code repository: {a.code_url}")
 if a.doi:
-    card = card.replace("(DOI: TODO)", f"(DOI: [{a.doi}](https://doi.org/{a.doi}))")
+    card = card.replace("Hugging Face.", f"Hugging Face (DOI: [{a.doi}](https://doi.org/{a.doi})).", 1)
 open(card_path, "w").write(card)
 left = [l.strip() for l in card.split("\n") if "TODO" in l]
 print("card TODOs left:", left or "none")

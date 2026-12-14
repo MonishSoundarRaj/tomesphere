@@ -75,16 +75,15 @@ def main():
                 if n < FULL[c[0]] and c[1] == 0:
                     s += f"{{\\scriptsize\\,({n})}}"
                 row.append(s)
-            row.append(f"{r['cost']:.3f}".lstrip("0") if "cost" in r else "--")
             lines.append(" & ".join(row) + " \\\\")
         lines.append("\\midrule")
     body = "\n".join(lines[:-1])
     tex = f"""% Written by bench/tomebench/paper_table.py; do not edit by hand.
-\\begin{{tabular*}}{{\\textwidth}}{{@{{\\extracolsep{{\\fill}}}}l l cc cc cc c r@{{}}}}
+\\begin{{tabular*}}{{\\textwidth}}{{@{{\\extracolsep{{\\fill}}}}l l cc cc cc c@{{}}}}
 \\toprule
- & & \\multicolumn{{2}}{{c}}{{Registry (278)}} & \\multicolumn{{2}}{{c}}{{Cite, biomed. (100)}} & \\multicolumn{{2}}{{c}}{{Cite, arXiv (100)}} & Read (300) & \\\\
+ & & \\multicolumn{{2}}{{c}}{{Registry (278)}} & \\multicolumn{{2}}{{c}}{{Cite, biomed. (100)}} & \\multicolumn{{2}}{{c}}{{Cite, arXiv (100)}} & Read (300) \\\\
 \\cmidrule(lr){{3-4}} \\cmidrule(lr){{5-6}} \\cmidrule(lr){{7-8}} \\cmidrule(lr){{9-9}}
-Model & Tools & R & F1 & R & F1 & R & F1 & Acc. & \\$/q \\\\
+Model & Tools & R & F1 & R & F1 & R & F1 & Acc. \\\\
 \\midrule
 {body}
 \\bottomrule

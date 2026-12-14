@@ -20,6 +20,8 @@ LINKS reads the links table from another file: release/dist/links became the cor
 that must match the earlier runs uses the released one:
 
     LINKS=../../release/out/links_v1_released/data_0.parquet OFFLINE_PORT=7915 .venv/bin/python -u tomebench/offline_toolserver.py
+NO_OFFSET=1 serves get_full_text as before 2026-11-29, when the find-all runs ran: no offset argument and no note on
+where the text was cut (Claude's arXiv cite questions, rerun 2026-12-13 to match the other models' runs).
 """
 import asyncio
 import json
@@ -35,6 +37,8 @@ import tomesphere_mcp as tm  # noqa: E402
 
 PORT = int(os.environ.get("OFFLINE_PORT", 7910))
 EXTRA = {x.strip() for x in os.environ.get("TOME_EXTRA", "").split(",") if x.strip()}
+NO_OFFSET = os.environ.get("NO_OFFSET") == "1"
+CUT_NOTE = re.compile(r"\n\n…\(cut at [\d,]+ of [\d,]+ characters; call again with offset=\d+ for the rest, or raise max_chars\)$")
 rel = tm.Release(os.path.join(REL, "dist"), os.path.join(REL, "offline_index"))
 if os.environ.get("LINKS"):
     rel.con.sql(f"create or replace view links as select * from read_parquet('{os.path.abspath(os.environ['LINKS'])}')")
@@ -80,6 +84,9 @@ def specs() -> list[dict]:
             props["date_min"] = {"type": "string", "description": "Earliest publication date, YYYY-MM-DD (inclusive)."}
             props["date_max"] = {"type": "string", "description": "Latest publication date, YYYY-MM-DD (inclusive)."}
         desc = FT_DESC if t.name == "search_papers" and FT else t.description
+        if NO_OFFSET and t.name == "get_full_text":
+            schema["properties"].pop("offset", None)
+            desc = re.sub(r"\s*offset: start\s+this many characters in, to read past an earlier cut \(default 0\)\.", "", desc)
         out.append({"name": t.name, "description": desc, "inputSchema": schema})
     return out + ([RECORD_TOOL] if "records" in EXTRA else [])
 
@@ -195,7 +202,11 @@ class Handler(BaseHTTPRequestHandler):
             elif name == "find_papers_citing_record" and "records" in EXTRA:
                 text = records(args)
             elif name in NAMES:
+                if NO_OFFSET and name == "get_full_text":
+                    args.pop("offset", None)
                 text = text_of(asyncio.run(mcp.call_tool(name, args)))
+                if NO_OFFSET and name == "get_full_text":
+                    text = CUT_NOTE.sub("", text)
             else:
                 raise ValueError(f"unknown tool {name}")
             self._send({"content": [{"type": "text", "text": text}]})

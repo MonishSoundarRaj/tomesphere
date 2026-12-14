@@ -76,7 +76,7 @@ def main():
               f"{sh(o):5.2f}→{sh(n):.2f}     {acc(o, s_old):.3f} (n={len(s_old):3}) / {acc(o, u_old):.3f} (n={len(u_old):3})"
               f"   {up_why:3} of {len(up):3}")
     print("\nEurope PMC by domain (new runs): share of questions per outcome (tomebench/failures.py)")
-    for lane in [f"{m}_openc" for m in ("ds", "qw", "go", "ge")] + ["ds_fta"]:
+    for lane in [f"{m}_openc" for m in ("so", "ds", "qw", "go", "ge")] + ["so_fta", "ds_fta"]:  # so_*: Claude, 2026-12-13
         log = best_log(lane, "read")
         if not log:
             continue

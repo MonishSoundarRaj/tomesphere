@@ -26,7 +26,10 @@ CITES = {("pdb-4LU5", "PMC12808477"), ("pdb-6KZB", "PMC13026756"), ("pdb-3RD5", 
          ("pdb-5FSA", "PMC13184180"), ("pdb-2C9V", "PMC12945668"), ("pdb-4JF4", "PMC13030396"),
          ("pdb-4DKL", "PMC12951310"), ("pdb-8TQD", "PMC12759265"), ("pdb-8TQD", "PMC12894414"),
          ("pdb-8TQD", "PMC12970217"), ("pdb-4EKL", "PMC12827101"), ("pdb-4EKL", "PMC12894414"),
-         ("pdb-4GV1", "PMC12856895"), ("pdb-4JSV", "PMC12788648"), ("pdb-5GWK", "PMC13028858")}
+         ("pdb-4GV1", "PMC12856895"), ("pdb-4JSV", "PMC12788648"), ("pdb-5GWK", "PMC13028858"),
+         # the author's hand check (2026-12-13, release/pdb_hand_check.py) found one more: "pdb entry: 7RFS" in the
+         # PMC text, which the release does not hold (no full text), so the audit saw only the abstract
+         ("pdb-7RFS", "PMC13133898")}
 # A PDB cue nearby, but the mention is something else: 5-hydroxymethylcytosine in a paper that also cites PDB entries.
 NOT_CITES = {("pdb-5HMC", "PMC12923530")}
 

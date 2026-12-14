@@ -62,7 +62,8 @@ def save(fig, name: str):
 # Label placement for the blue points (our tools), which the Europe PMC reruns do not move: (dx, dy) points, alignment.
 LABEL_AT = {("registry", "ge"): (0, 7, "center"),
             ("cite", "ds"): (-4, 0, "right"), ("cite", "so"): (-4, 3, "right"), ("cite", "gl"): (4, -6, "left"),
-            ("read", "qw"): (0, 6, "center"), ("read", "ge"): (-4, 0, "right")}  # Qwen and gpt-oss sit 0.006 apart
+            ("read", "qw"): (0, 6, "center"), ("read", "go"): (0, -7, "center"),
+            ("read", "ge"): (-4, 0, "right")}  # Qwen, gpt-oss and Claude sit within 0.25 decades of each other
 TINY = {"so": "Claude", "ds": "DeepSeek", "gl": "GLM", "qw": "Qwen", "go": "gpt-oss", "ge": "Gemma"}  # full names in the caption
 
 
@@ -101,7 +102,7 @@ def cost_score():
     handles = [plt.Line2D([], [], marker="o", ls="", color=BLUE, markeredgecolor="white", markersize=5,
                           label="our tools, full-text search"),
                plt.Line2D([], [], marker="s", ls="", color=ORANGE, markeredgecolor="white", markersize=5,
-                          label="Europe PMC + OpenAlex")]
+                          label="Europe PMC")]
     fig.legend(handles=handles, loc="upper center", ncol=2, frameon=False, bbox_to_anchor=(0.5, 1.06))
     fig.tight_layout(w_pad=1.2)
     save(fig, "cost_score")
@@ -147,7 +148,7 @@ def failures():
     handles = [plt.Line2D([], [], marker="o", ls="", color=BLUE, markeredgecolor="white", markersize=5,
                           label="our tools, full-text search"),
                plt.Line2D([], [], marker="s", ls="", color=ORANGE, markeredgecolor="white", markersize=5,
-                          label="Europe PMC + OpenAlex")]
+                          label="Europe PMC")]
     fig.legend(handles=handles, loc="upper center", ncol=2, frameon=False, bbox_to_anchor=(0.55, 1.07),
                handletextpad=0.2, columnspacing=1.2)
     fig.tight_layout(h_pad=0.9, w_pad=0.8)
