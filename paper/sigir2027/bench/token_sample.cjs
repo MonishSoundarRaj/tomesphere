@@ -1,7 +1,7 @@
 // Random papers per source for the token-cost table (250 arXiv, 250 PMC, 200 bioRxiv, 150 medRxiv,
 // 75 eLife, 75 F1000Research). Read-only. Out: data/token_sample.tsv (source, id).
 //   node --env-file=<env> token_sample.cjs > data/token_sample.tsv
-const { Client } = require("/tmp/tomesphere-bench/node_modules/pg");
+const { Client } = require("pg");
 
 const N = { arxiv: 250, pmc: 250, biorxiv: 200, medrxiv: 150, elife: 75, f1000: 75 };
 (async () => {

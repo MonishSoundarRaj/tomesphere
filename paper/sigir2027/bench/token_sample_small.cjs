@@ -1,7 +1,7 @@
 // eLife and F1000Research rows for the token sample (token_sample.cjs scans too slowly for small
 // sources): all ids of the source, then 75 at random. Read-only. Appends to data/token_sample.tsv.
 //   node --env-file=<env> token_sample_small.cjs >> data/token_sample.tsv
-const { Client } = require("/tmp/tomesphere-bench/node_modules/pg");
+const { Client } = require("pg");
 
 (async () => {
   const c = new Client({ connectionString: process.env.NEON_DATABASE_URL });

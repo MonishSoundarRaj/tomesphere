@@ -1,7 +1,7 @@
 // Random sample of papers per publisher (by DOI prefix) for the publisher-access study.
 // Read-only. Out: sample.tsv (publisher, doi, id, title).
 //   node --env-file=<env> sample.cjs > sample.tsv
-const { Client } = require("/tmp/tomesphere-bench/node_modules/pg");
+const { Client } = require("pg");
 
 const N = Number(process.env.N || 40);  // N=200 for the larger run (sample200.tsv)
 // PMC papers are open access, so their publisher pages are open too.
@@ -11,7 +11,7 @@ const PREFIXES = [
   ["Frontiers", "10.3389/", "pmc"], ["MDPI", "10.3390/", "pmc"], ["Oxford UP", "10.1093/", "pmc"],
   ["Taylor & Francis", "10.1080/", "pmc"], ["SAGE", "10.1177/", "pmc"],
 ];
-// Repositories and preprint servers, by Tomesphere source (fetched at their own sites).
+// Repositories and preprint servers, by snapshot source (fetched at their own sites).
 const SOURCES = [["arXiv", "arxiv"], ["PMC", "pmc"], ["bioRxiv", "biorxiv"], ["medRxiv", "medrxiv"],
   ["eLife", "elife"], ["F1000Research", "f1000"]];
 
