@@ -1,6 +1,7 @@
 # Tomesphere and TomeBench
 
 [![Hugging Face dataset](https://img.shields.io/badge/%F0%9F%A4%97%20dataset-tomesphere--v2026.08-ffcc4d)](https://huggingface.co/datasets/MonishSoundarRaj1/tomesphere-v2026.08)
+[![DOI](https://img.shields.io/badge/DOI-10.57967%2Fhf%2F12421-blue)](https://doi.org/10.57967/hf/12421)
 [![MCP server](https://img.shields.io/badge/MCP-mcp.tomesphere.com-6f42c1)](https://mcp.tomesphere.com/api/mcp)
 [![Code: Apache 2.0](https://img.shields.io/badge/code-Apache%202.0-blue.svg)](LICENSE)
 [![Data: ODC-By 1.0](https://img.shields.io/badge/data-ODC--By%201.0-2ea44f.svg)](https://opendatacommons.org/licenses/by/1-0/)
@@ -12,7 +13,7 @@ what those tools let an agent find.
 
 | | |
 |---|---|
-| Data (Parquet, 140 GB, and a 10,000-paper sample) | [Hugging Face](https://huggingface.co/datasets/MonishSoundarRaj1/tomesphere-v2026.08) |
+| Data (Parquet, 140 GB, and a 10,000-paper sample) | [Hugging Face](https://huggingface.co/datasets/MonishSoundarRaj1/tomesphere-v2026.08), DOI [10.57967/hf/12421](https://doi.org/10.57967/hf/12421) |
 | Hosted MCP endpoint (free, no account) | `https://mcp.tomesphere.com/api/mcp` |
 | Website | [tomesphere.com](https://tomesphere.com) |
 
@@ -81,6 +82,7 @@ Code: Apache 2.0. Our data layers: ODC-By 1.0; each paper's text keeps its own l
   title        = {Tomesphere: Open Tools over 8.6M Papers and 5.7M Full Texts for Literature Agents},
   author       = {Soundar Raj, Monish},
   year         = {2026},
+  doi          = {10.57967/hf/12421},
   howpublished = {\url{https://huggingface.co/datasets/MonishSoundarRaj1/tomesphere-v2026.08}}
 }
 ```

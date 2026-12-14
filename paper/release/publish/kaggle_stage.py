@@ -61,9 +61,9 @@ def description():
     body = f"{first}\n\n{NOTE}\n\n{rest}"
     start, end = body.index("## Use\n"), body.index("## Citation\n")
     body = body[:start] + USE + body[end:]
-    old = "- **Distribution.** Hugging Face."
+    old = "- **Distribution.** Hugging Face (DOI"
     assert body.count(old) == 1
-    return body.replace(old, "- **Distribution.** Hugging Face, and this Kaggle mirror.")
+    return body.replace(old, "- **Distribution.** Hugging Face and this Kaggle mirror (DOI")
 
 
 def main():

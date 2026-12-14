@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use the Tomesphere snapshot, its tools or TomeBench, please cite the paper."
 title: "Tomesphere snapshot v2026.08 and TomeBench"
 version: "2026.08"
+doi: "10.57967/hf/12421"
 license: Apache-2.0
 url: "https://tomesphere.com"
 repository-code: "https://github.com/MonishSoundarRaj/tomesphere"
