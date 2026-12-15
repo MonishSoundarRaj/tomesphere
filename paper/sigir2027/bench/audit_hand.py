@@ -6,9 +6,12 @@ shown (logs/audit/judge_*.jsonl hold them).
 
     .venv/bin/python audit_hand.py build logs/audit/hand_check_50.html
     .venv/bin/python audit_hand.py score ~/Downloads/summary_hand_check_results.csv
+    .venv/bin/python audit_hand.py review logs/audit/hand_check_50_review.md    # the author's written review -> .csv
+    .venv/bin/python audit_hand.py judges logs/audit/hand_check_50_review.csv   # against the two judges
 """
 import csv
 import json
+import re
 import sys
 from collections import Counter
 
@@ -168,6 +171,100 @@ def build(out: str):
     print(f"{len(ps)} papers, {sum(c.values())} items: {dict(c)} -> {out}")
 
 
+def review(path: str):
+    """The author's review written out per paper (logs/audit/hand_check_50_review.md, 2026-12-14) -> the CSV that
+    Export writes, next to it. Each line names the item ("Finding 2", a quoted entity mention, or a list of gene or
+    protein names) and its verdict; every item on the page must get exactly one."""
+    ps = papers()
+    head, line = re.compile(r"^\*\*#(\d+)\. (.*)\*\*$"), re.compile(
+        r"^\* \*\*(?P<kind>[^*:]+?)(?::\*\*|\*\* \((?P<desc>.*?)\):) (?P<v>OK|\*\*(?:adds/overstates|contradicts|wrong)\*\*)")
+    verdict = {"OK": "ok", "**adds/overstates**": "wrong", "**contradicts**": "contradicts", "**wrong**": "wrong"}
+    ans, bad, p = {}, [], None
+    for s in open(path):
+        s = s.strip()
+        if m := head.match(s):
+            p = ps[int(m[1]) - 1]
+            assert re.sub(r"\W+", "", m[2]) == re.sub(r"\W+", "", p["title"]), (m[2], p["title"])  # thin spaces, final dot
+            continue
+        if not s.startswith("* "):
+            continue
+        m = line.match(s)
+        if not m:
+            bad.append(s)
+            continue
+        kind, desc, v = m["kind"].lower(), m["desc"] or "", verdict[m["v"]]
+        if kind.startswith("finding "):
+            idx = [i for i, it in enumerate(p["items"]) if it["kind"] == "finding"][int(kind.split()[1]) - 1:][:1]
+        elif kind in ("summary", "contribution", "paper type"):
+            idx = [i for i, it in enumerate(p["items"]) if it["kind"] == kind]
+        elif kind in ("genes", "proteins"):  # one line for a list of names
+            names = set(re.findall(r"`([^`]+)`", desc.split("→")[0]))
+            idx = [i for i, it in enumerate(p["items"]) if it["kind"] == kind[:-1] and it["text"].split('"')[1] in names]
+        else:
+            mention = re.search(r'"(.+?)"', desc)[1]
+            idx = [i for i, it in enumerate(p["items"]) if it["kind"] == kind and it["text"].startswith(f'"{mention}"')
+                   and (p["id"], i) not in ans][:1]
+        if not idx:
+            bad.append(f"#{p['n'] + 1}: {s}")
+        for i in idx:
+            assert (p["id"], i) not in ans, s
+            ans[p["id"], i] = v
+    missing = [f"#{p['n'] + 1} {it['kind']}: {it['text'][:60]}" for p in ps for i, it in enumerate(p["items"])
+               if (p["id"], i) not in ans]
+    print(f"{len(ans)} items answered; review lines not matched: {len(bad)}; page items without an answer: {len(missing)}")
+    for s in bad + missing:
+        print("  ", s)
+    out = path.rsplit(".", 1)[0] + ".csv"
+    with open(out, "w", newline="") as f:
+        w = csv.writer(f, quoting=csv.QUOTE_ALL)
+        w.writerow(["paper", "item", "kind", "text", "answer"])
+        for p in ps:
+            for i, it in enumerate(p["items"]):
+                w.writerow([p["id"], i, it["kind"], it["text"], ans.get((p["id"], i), "")])
+    print("->", out)
+
+
+def judges(path: str):
+    """The hand marks (CSV) against each judge on the same items: wrong rates and agreement. Statements and paper
+    type from judge_<m>.jsonl, entities by type and mention (genes and proteins from judge2_genes_<m>.jsonl, which
+    judged the released links)."""
+    hand = {(r["paper"], int(r["item"])): r["answer"] != "ok" for r in csv.DictReader(open(path))}
+    ps = papers()
+    group = lambda k: ("statements" if k in ("summary", "contribution", "finding") else k if k == "paper type"
+                       else "species, disease" if k in ("species", "disease") else "chemical, gene, protein")
+    for m in ("glm-5.3", "deepseek-v4.1-flash"):
+        js = {}
+        for f in (f"logs/audit/judge_{m}.jsonl", f"logs/audit/judge2_genes_{m}.jsonl"):
+            for r in filter(lambda r: "verdict" in r, map(json.loads, open(f))):  # failed calls were retried
+                v, ents = r["verdict"], {}
+                for n, t, mention in re.findall(r'^E(\d+) \((\w+)\): mention "(.*?)" -> ', r["prompt"], re.M):
+                    e = next((x for x in v["entities"] if x["item"] == f"E{n}"), {})
+                    ents.setdefault((t, mention), []).append(e.get("verdict") not in ("correct", None))
+                d = js.setdefault(r["id"], {"ents": {}})
+                d["ents"].update({k: x for k, x in ents.items() if (k[0] in ("genes", "proteins")) == ("genes" in f)})
+                if "genes" not in f:
+                    d["stmts"] = [s.get("verdict") not in ("supported", None) for s in v["statements"]]
+                    d["type"] = (v.get("paper_type") or {}).get("verdict") not in ("correct", None)
+        c = {}
+        for p in ps:
+            j, si, used = js[p["id"]], 0, Counter()
+            for i, it in enumerate(p["items"]):
+                k = it["kind"]
+                if group(k) == "statements":
+                    jw, si = j["stmts"][si], si + 1
+                elif k == "paper type":
+                    jw = j["type"]
+                else:
+                    key = (k if k == "species" else k + "s", it["text"].split('"')[1])
+                    jw, used[key] = j["ents"][key][used[key]], used[key] + 1
+                g = c.setdefault(group(k), Counter())
+                g["n"] += 1; g["hand"] += hand[p["id"], i]; g["judge"] += jw; g["agree"] += hand[p["id"], i] == jw
+        print(m)
+        for g, x in c.items():
+            print(f"  {g:24s} n {x['n']:3d}  wrong: hand {x['hand'] / x['n']:.1%}, judge {x['judge'] / x['n']:.1%};"
+                  f" agree {x['agree'] / x['n']:.1%}")
+
+
 def score(path: str):
     rows = list(csv.DictReader(open(path)))
     by = {}
@@ -180,4 +277,4 @@ def score(path: str):
 
 
 if __name__ == "__main__":
-    {"build": build, "score": score}[sys.argv[1]](sys.argv[2])
+    {"build": build, "review": review, "judges": judges, "score": score}[sys.argv[1]](sys.argv[2])

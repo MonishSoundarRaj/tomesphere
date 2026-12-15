@@ -51,7 +51,20 @@ def cost_q(lane_: str, task: str) -> float | None:
     return summarize(log, task)["cost_q"] if log else None
 
 
+def left_titles(fig):
+    """Start each left-aligned panel title where the panel's labels start (tick labels, axis label), not at its axis
+    line. Call after the layout is final, just before saving."""
+    fig.canvas.draw()
+    r = fig.canvas.get_renderer()
+    for ax in fig.axes:
+        t = ax._left_title  # the Text that set_title(..., loc="left") fills
+        box = ax.yaxis.get_tightbbox(r)
+        if t.get_text() and box is not None and ax.bbox.width:
+            t.set_x(min(0.0, (box.x0 - ax.bbox.x0) / ax.bbox.width))
+
+
 def save(fig, name: str):
+    left_titles(fig)
     for ext in ("pdf", "png"):
         fig.savefig(os.path.join(FIG, f"{name}.{ext}"), dpi=300 if ext == "png" else None, bbox_inches="tight",
                     pad_inches=0.02)

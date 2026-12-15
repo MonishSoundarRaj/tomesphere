@@ -1,0 +1,155 @@
+n,section,family,question,paper,cited,sets,answer
+1,A,registry,pdb-4JSV,PMC12904431,,fta off,no
+2,A,registry,trial-NCT02897765,PMC13079284,,fta,no
+3,A,registry,trial-NCT03036488,PMC12993437,,fta,no
+4,A,registry,pdb-4G8A,PMC12910651,,fta off open,no
+5,A,registry,pdb-3AJ7,PMC12942901,,fta open,no
+6,A,registry,trial-NCT01984242,PMC13095203,,fta open,no
+7,A,registry,trial-NCT00045968,PMC12944923,,fta,no
+8,A,registry,trial-NCT05520567,PMC13114347,,fta,no
+9,A,registry,pdb-4G8A,PMC13055230,,fta open,no
+10,A,registry,trial-NCT02897765,PMC12846397,,fta,no
+11,A,registry,trial-NCT04191499,PMC13204081,,fta,no
+12,A,registry,pdb-3RD5,PMC12994016,,fta,no
+13,A,registry,trial-NCT05239143,PMC13057459,,fta,no
+14,A,registry,trial-NCT04191499,PMC12938948,,fta open,no
+15,A,registry,pdb-2FG0,10.64898/2026.01.31.703028,,fta,no
+16,A,registry,pdb-5FSA,PMC13150599,,fta,no
+17,A,registry,pdb-5FSA,PMC13056186,,fta open,no
+18,A,registry,trial-NCT05075577,PMC12954635,,fta,no
+19,A,registry,trial-NCT05096221,PMC13163949,,fta,no
+20,A,registry,trial-NCT05927142,PMC13140820,,fta open,no
+21,A,registry,trial-NCT05660538,PMC12926992,,off,no
+22,A,registry,pdb-2W3L,PMC12842368,,off,no
+23,A,registry,trial-NCT05131022,PMC12842368,,off,no
+24,A,registry,trial-NCT03832621,PMC13021829,,fta off open,no
+25,A,registry,trial-NCT01716481,PMC12931286,,fta off open,no
+26,A,registry,pdb-4EKL,PMC12938557,,off open,no
+27,A,registry,trial-NCT01273181,PMC13189840,,fta off open,no
+28,A,registry,pdb-5IKQ,PMC12845445,,fta off open,no
+29,A,registry,trial-NCT01716481,PMC13193451,,off,no
+30,A,registry,pdb-2FG0,PMC13039773,,fta off open,no
+31,A,registry,trial-NCT05166889,PMC12979430,,fta off open,no
+32,A,registry,trial-NCT06128629,PMC13124466,,off,no
+33,A,registry,pdb-4EKL,10.64898/2026.02.19.706771,,off,no
+34,A,registry,trial-NCT02179970,PMC13149170,,off open,no
+35,A,registry,trial-NCT07082868,PMC12835395,,off,no
+36,A,registry,trial-NCT01945775,PMC13144628,,fta off open,no
+37,A,registry,trial-NCT05565248,PMC13178646,,off,no
+38,A,registry,trial-NCT06419374,PMC12830047,,fta off,no
+39,A,registry,pdb-5IKQ,PMC12969920,,off,no
+40,A,registry,trial-NCT03126916,PMC12935704,,fta off open,no
+41,A,registry,trial-NCT04313634,PMC13050697,,open,no
+42,A,registry,trial-NCT01814046,PMC12896653,,fta open,no
+43,A,registry,pdb-8RI2,PMC12963795,,fta open,no
+44,A,registry,trial-NCT02903914,PMC13203887,,fta open,no
+45,A,registry,pdb-3AJ7,PMC13210871,,fta open,no
+46,A,registry,trial-NCT03028740,PMC13201123,,open,no
+47,A,registry,trial-NCT03579927,PMC12954532,,open,no
+48,A,registry,trial-NCT01320527,PMC13074174,,open,no
+49,A,registry,trial-NCT03356392,PMC12866211,,open,no
+50,A,registry,pdb-6OJZ,10.64898/2026.05.11.724270,,open,no
+51,A,registry,trial-NCT01141023,PMC13103267,,open,no
+52,A,registry,trial-NCT05382299,PMC13205814,,fta open,no
+53,A,registry,trial-NCT03897881,PMC13204206,,fta open,no
+54,A,registry,pdb-5DQ8,10.64898/2026.03.18.712694,,open,no
+55,A,registry,trial-NCT05761171,PMC13080241,,fta open,no
+56,A,registry,trial-NCT02452424,PMC12916704,,open,no
+57,A,registry,pdb-5GWK,PMC12923669,,open,no
+58,A,registry,trial-NCT03505710,PMC12984520,,open,no
+59,A,registry,trial-NCT03434379,PMC13167520,,open,no
+60,A,registry,pdb-3RD5,PMC12985038,,fta off open,no
+61,A,cite,cite-125,PMC12819640,,fta,no
+62,A,cite,cite-184,PMC13098303,,fta,no
+63,A,cite,cite-149,PMC12782153,,fta,no
+64,A,cite,cite-120,PMC12969886,,fta,no
+65,A,cite,cite-159,10.64898/2026.02.03.703439,,fta,no
+66,A,cite,cite-107,2604.14838,,fta,no
+67,A,cite,cite-180,10.7554/eLife.110414,,fta off,yes
+68,A,cite,cite-105,PMC12975436,,fta,no
+69,A,cite,cite-127,PMC13119710,,fta,no
+70,A,cite,cite-120,PMC12888366,,fta,no
+71,A,cite,cite-181,PMC13197957,,fta,no
+72,A,cite,cite-148,10.64898/2026.01.13.699388,,fta,yes
+73,A,cite,cite-107,PMC13198385,,fta,no
+74,A,cite,cite-134,PMC13209985,,fta,no
+75,A,cite,cite-171,PMC13122559,,fta,no
+76,A,cite,cite-164,PMC12886481,,fta,no
+77,A,cite,cite-120,PMC13197804,,fta,no
+78,A,cite,cite-107,PMC13170260,,fta open,no
+79,A,cite,cite-110,PMC12944259,,fta,no
+80,A,cite,cite-147,10.64898/2026.02.15.704070,,fta,no
+81,A,cite,cite-185,PMC13229692,,off,no
+82,A,cite,cite-172,PMC12853703,,off,no
+83,A,cite,cite-110,PMC13201445,,off,no
+84,A,cite,cite-126,PMC12858628,,fta off open,yes
+85,A,cite,cite-171,PMC13130492,,off,no
+86,A,cite,cite-119,PMC12871999,,off,no
+87,A,cite,cite-164,PMC13066224,,off,no
+88,A,cite,cite-164,PMC12842184,,off,no
+89,A,cite,cite-113,PMC12985117,,off,no
+90,A,cite,cite-115,PMC13223889,,off,no
+91,A,cite,cite-147,PMC12891911,,off,no
+92,A,cite,cite-190,PMC13119447,,fta off,no
+93,A,cite,cite-110,PMC13057289,,off,no
+94,A,cite,cite-172,PMC13086512,,off,no
+95,A,cite,cite-116,PMC12975451,,open,no
+96,A,cite,cite-171,PMC12772631,,open,no
+97,A,cite,cite-162,PMC13221759,,open,no
+98,A,cite,cite-194,PMC13132790,,open,no
+99,A,cite,cite-103,PMC12996071,,open,no
+100,A,cite,cite-116,PMC13003885,,open,no
+101,A,cite,cite-169,PMC12978933,,open,no
+102,A,cite,cite-142,10.64898/2026.05.05.722890,,open,no
+103,A,cite,cite-116,PMC13124875,,open,no
+104,A,cite,cite-116,PMC12942669,,open,no
+105,A,cite,cite-153,PMC13042434,,open,no
+106,A,cite,cite-116,PMC12985905,,open,no
+107,A,cite,cite-116,PMC13171206,,open,no
+108,A,cite,cite-157,10.64898/2026.03.26.26349370,,open,no
+109,A,cite,cite-131,PMC12887856,,open,no
+110,A,cite,cite-116,PMC13211593,,open,no
+111,A,cite,cite-131,PMC13072162,,open,no
+112,A,cite,cite-186,PMC13010124,,open,no
+113,A,cite,cite-116,PMC13208055,,open,no
+114,A,cite,cite-161,PMC13165813,,open,no
+115,B,cite,cite-166,PMC13160313,PMC12060195,,yes
+116,B,cite,cite-155,PMC13053663,PMC7361186,,yes
+117,B,cite,cite-185,PMC13086596,PMC3941799,,yes
+118,B,cite,cite-180,PMC12803276,PMC7153906,,yes
+119,B,cite,cite-138,PMC13024675,PMC11431325,,yes
+120,B,cite,cite-121,PMC13034180,PMC5572636,,yes
+121,B,cite,cite-151,PMC12938270,PMC12467211,,yes
+122,B,cite,cite-191,PMC13084250,PMC7242740,,yes
+123,B,cite,cite-124,PMC12871334,PMC6555186,,yes
+124,B,cite,cite-100,PMC13139356,PMC11189439,,yes
+125,B,cite,cite-113,PMC12871354,PMC4551349,,yes
+126,B,cite,cite-152,PMC12933282,PMC7417387,,yes
+127,B,cite,cite-112,PMC12873875,PMC10585818,,yes
+128,B,cite,cite-118,PMC13205963,PMC4626640,,yes
+129,B,cite,cite-195,PMC13139031,PMC9253621,,yes
+130,B,cite,cite-158,10.64898/2026.03.31.26349817,PMC9472134,,yes
+131,B,cite,cite-150,PMC13203310,PMC11505898,,yes
+132,B,cite,cite-157,PMC12871794,PMC10457310,,yes
+133,B,cite,cite-194,PMC13199318,PMC5859251,,yes
+134,B,cite,cite-176,PMC13209290,PMC12474250,,yes
+135,B,cite,cite-115,PMC12937680,PMC6507053,,yes
+136,B,cite,cite-185,PMC13207772,PMC9731997,,yes
+137,B,cite,cite-130,PMC13144550,PMC10435881,,yes
+138,B,cite,cite-133,PMC13138082,PMC9229785,,yes
+139,B,cite,cite-196,PMC12905584,PMC11425893,,yes
+140,B,cite,cite-172,PMC13108866,PMC8394916,,yes
+141,B,cite,cite-105,PMC12919000,PMC9991012,,yes
+142,B,cite,cite-171,PMC13211877,PMC9118717,,yes
+143,B,cite,cite-129,PMC12873983,PMC9691856,,yes
+144,B,cite,cite-124,PMC12871334,PMC10915023,,yes
+145,B,cite,cite-183,PMC13082007,PMC10781639,,yes
+146,B,cite,cite-172,PMC13108866,PMC4713453,,yes
+147,B,cite,cite-123,PMC13007414,PMC10689486,,yes
+148,B,cite,cite-159,PMC12940890,PMC7618397,,yes
+149,B,cite,cite-195,PMC13139031,PMC10808075,,yes
+150,B,cite,cite-154,PMC13210371,PMC7915729,,yes
+151,B,cite,cite-158,PMC13192206,PMC9472134,,yes
+152,B,cite,cite-160,PMC13124613,PMC8308413,,yes
+153,B,cite,cite-115,PMC12937680,PMC8432723,,yes
+154,B,cite,cite-171,PMC13211877,PMC7484793,,yes

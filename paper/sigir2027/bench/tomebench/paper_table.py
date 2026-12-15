@@ -18,7 +18,7 @@ from report import BENCH, DATA, answer, best_log, gold_flags, gold_v3, paired_p,
 OUT = os.path.join(BENCH, "..", "tables", "tomebench.tex")
 MODELS = [("so", "Claude Sonnet 5.5"), ("ds", "DeepSeek V4.1 Flash"), ("gl", "GLM-5.3"), ("qw", "Qwen3.8 27B"),
           ("go", "gpt-oss-120b"), ("ge", "Gemma 4 26B-A4B")]
-BACKENDS = [("fta", "\\ts{} full text"), ("off", "\\ts{} title/abstract"), ("open", "Europe PMC + OpenAlex"),
+BACKENDS = [("fta", "\\ts{} full text"), ("off", "\\ts{} title/abstract"), ("open", "Europe PMC"),
             ("none", "no tools")]
 BIO = set(open(f"{DATA}/cite_bio_ids.txt").read().strip().split(","))
 FULL = {"registry": 278, "cite_bio": 100, "cite_arxiv": 100, "read": 300}
