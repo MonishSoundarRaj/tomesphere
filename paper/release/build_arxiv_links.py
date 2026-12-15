@@ -11,7 +11,7 @@ The site's `benchmarks` field (results extracted in the 2024 build) is left out:
 
 Method names that are spam (support-number and travel scams posted to Papers with Code) are dropped.
 
-    ../sigir2027/bench/.venv/bin/python -u build_arxiv_links.py raw/arxiv_links.jsonl dist
+    ../eval/bench/.venv/bin/python -u build_arxiv_links.py raw/arxiv_links.jsonl dist
 """
 import json
 import os

@@ -36,7 +36,7 @@ claude mcp add tomesphere-offline -- python /abs/path/tomesphere_mcp.py serve /a
 
 ## TomeBench
 
-Questions and gold sets are in `paper/sigir2027/bench/data/tomebench/`:
+Questions and gold sets are in `paper/eval/bench/data/tomebench/`:
 
 | File | Questions |
 |---|---|
@@ -46,11 +46,11 @@ Questions and gold sets are in `paper/sigir2027/bench/data/tomebench/`:
 | `window_ids.tsv` | maps any identifier of a window paper to its snapshot id, for scoring |
 
 The harness runs on [Inspect](https://inspect.aisi.org.uk/). Tasks and the agent are in
-`paper/sigir2027/bench/tomebench/` (`tasks.py`, `agent.py`); the tool servers are `offline_toolserver.py` (our
+`paper/eval/bench/tomebench/` (`tasks.py`, `agent.py`); the tool servers are `offline_toolserver.py` (our
 tools over the files) and `open_toolserver.py` (Europe PMC and OpenAlex). For example:
 
 ```bash
-cd paper/sigir2027/bench
+cd paper/eval/bench
 inspect eval tomebench/tasks.py@registry --solver tomebench/agent.py@find_all -S backend=offline_fta --model <provider/model>
 python tomebench/report.py          # scores, paired tests
 ```
@@ -69,7 +69,7 @@ python tomebench/report.py          # scores, paired tests
 | Search without an agent | `tomebench/retrieval_eval.py` | `tables/retrieval.tex` |
 | Building the snapshot | `paper/release/*.py` | the dataset |
 
-Paths in the second column are relative to `paper/sigir2027/bench/`.
+Paths in the second column are relative to `paper/eval/bench/`.
 
 ## License
 

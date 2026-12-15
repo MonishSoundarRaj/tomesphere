@@ -2,7 +2,7 @@
 
 TomeBench and the paper's results are described in the top-level README. This folder holds the offline tools;
 the scripts below built the release files. Paths are relative to `paper/`, and Python scripts run with
-`sigir2027/bench/.venv/bin/python`.
+`eval/bench/.venv/bin/python`.
 
 | Part | Scripts |
 |---|---|
@@ -10,9 +10,9 @@ the scripts below built the release files. Paths are relative to `paper/`, and P
 | Link layers (`entities_llm`, `entities_pubtator`, `links`) | `release/bio_tables.py`, `release/pubtator_table.py`, `release/fix_genes.py`, `release/text_links.py`, `release/assemble.py` |
 | Citation edges | `release/arxiv_citation_tables.py`, `release/fetch_arxiv.py`, `release/build_citations.py` (then `package.py`, `fix_release.py`) |
 | arXiv code, models, videos, reviews | `release/neon_arxiv.py`, `release/build_arxiv_links.py` |
-| Tokens per access mode | `sigir2027/bench/token_sample.cjs`, `token_cost.py` |
-| Publisher access study | `sigir2027/bench/pubstudy/sample.cjs`, `fetch.py` |
-| Quality audit | `sigir2027/bench/audit_sample.py`, `audit_sample_arxiv.py`, `audit_judge.py`, `audit_score.py`, `audit_regene.py` |
+| Tokens per access mode | `eval/bench/token_sample.cjs`, `token_cost.py` |
+| Publisher access study | `eval/bench/pubstudy/sample.cjs`, `fetch.py` |
+| Quality audit | `eval/bench/audit_sample.py`, `audit_sample_arxiv.py`, `audit_judge.py`, `audit_score.py`, `audit_regene.py` |
 
 ## Using the release offline
 

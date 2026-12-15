@@ -10,7 +10,7 @@
                   (hand-checked samples: logs/pdb_link_fix.txt)
   cod, zenodo     unchanged (COD links come from COD's records of each structure's paper; Zenodo DOIs are unambiguous)
 
-    ../sigir2027/bench/.venv/bin/python build_links_v3.py | tee logs/build_links_v3.txt
+    ../eval/bench/.venv/bin/python build_links_v3.py | tee logs/build_links_v3.txt
 Swapped into dist/links on 2026-11-26. The released table it corrects, and its sample, are kept in out/links_v1_released/.
 """
 import os

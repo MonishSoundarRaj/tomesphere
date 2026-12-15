@@ -1,11 +1,11 @@
-"""Figure 2 of the ICML version (written 2026-12-14): the snapshot and the benchmark at a glance, figures/glance.pdf.
+"""Figure 2 of the paper (written 2026-12-14): the snapshot and the benchmark at a glance, figures/glance.pdf.
 
   (a) papers per domain, with and without full text in the release      (release/logs/counts.json)
   (b) citation edges between snapshot papers, by where they come from    (release/logs/counts.json)
   (c) questions per family, by domain and record type                    (the benchmark's question files, gold v3)
   (d) gold papers per find-all question                                   (same)
 
-    cd ../sigir2027/bench && .venv/bin/python ../../icml2027/tools/glance.py
+    cd ../eval/bench && .venv/bin/python ../figtools/glance.py
 Release numbers come only from counts.json (count_release.py). Colours as in paper_figures.py: aqua = biomedical,
 yellow = arXiv, blue = what only our pipeline adds; every segment is labelled, so no reading depends on colour.
 """
@@ -22,7 +22,7 @@ from figstyle import left_titles  # noqa: E402
 import numpy as np  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BENCH = os.path.abspath(f"{HERE}/../../sigir2027/bench")
+BENCH = os.path.abspath(f"{HERE}/../../eval/bench")
 sys.path.insert(0, f"{BENCH}/tomebench")
 from report import DATA, gold_v3  # noqa: E402
 
@@ -30,7 +30,7 @@ COUNTS = os.path.abspath(f"{HERE}/../../release/logs/counts.json")
 OUT = os.path.abspath(f"{HERE}/../figures/glance")
 BLUE, AQUA, YELLOW = "#2a78d6", "#1baf7a", "#eda100"
 INK, INK2, GRID, LIGHT = "#0b0b0b", "#52514e", "#e4e3df", "#d9d8d3"
-TEXT_W = 6.75  # inches: ICML text width
+TEXT_W = 6.75  # inches: text width of the two-column layout
 
 plt.rcParams.update({"font.family": "Helvetica", "font.size": 7, "axes.labelsize": 7, "axes.titlesize": 7.5,
                      "xtick.labelsize": 6.5, "ytick.labelsize": 6.5, "axes.edgecolor": GRID, "axes.linewidth": 0.6,

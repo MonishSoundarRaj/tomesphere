@@ -7,7 +7,7 @@ arXiv id, DOI (arXiv's 10.48550/arXiv.* DOIs included) or PMID.
   dist/citations_external/  citing_id, citing_openalex, cited_id, cited_openalex, cited_doi: edges with
                             one end outside the snapshot (OpenAlex works, or a DOI in a reference list)
 
-    ../sigir2027/bench/.venv/bin/python build_citations.py dist [out_dir]
+    ../eval/bench/.venv/bin/python build_citations.py dist [out_dir]
 """
 import glob
 import os

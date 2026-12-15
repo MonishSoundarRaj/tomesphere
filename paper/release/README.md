@@ -14,7 +14,7 @@ Nothing here is published. Inputs are free public sources plus our own R2 backup
 | pubtator3/*2pubtator3.gz | NCBI FTP, 2026-11-17 (public domain) | curated entity links by PMID |
 | citation_edges2.dump, works_meta.dump | R2 backups | 122M OpenAlex citation edges, cited-work metadata |
 | ncbi_gene/gene_info.gz | NCBI FTP | genes of all organisms, for the gene-link fix |
-| ../sigir2027/bench/data/m3/ | local | bge-m3 vectors (1024-d fp16) for all 8,589,554 papers |
+| ../eval/bench/data/m3/ | local | bge-m3 vectors (1024-d fp16) for all 8,589,554 papers |
 
 ## Tables (out/)
 
@@ -33,5 +33,5 @@ Counts match Table 2 of the paper (NCT 171,352; PDB 103,543; COD 29,891; Zenodo 
 
 ## Quality audit
 
-`../sigir2027/bench/audit_*.py`, outputs in `../sigir2027/bench/logs/audit/`. 200 random biomedical papers
+`../eval/bench/audit_*.py`, outputs in `../eval/bench/logs/audit/`. 200 random biomedical papers
 with a summary, two judges (GLM-5.3, DeepSeek V4.1 Flash) and a 50-paper hand check (`audit_sheet.html`).

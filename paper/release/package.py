@@ -6,7 +6,7 @@
   sample/                     10,000 random papers with every table restricted to them
   SHA256SUMS
 
-    ../sigir2027/bench/.venv/bin/python package.py dist
+    ../eval/bench/.venv/bin/python package.py dist
 """
 import glob
 import hashlib

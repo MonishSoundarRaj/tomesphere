@@ -4,7 +4,7 @@ shards of 50,000 papers: out/fulltext/<tier>/part-NNNNN.parquet, tier "open" or 
 licenses.py). Email addresses are replaced in every text field. Resumable: ids already in a shard are
 skipped; ids that return no record are listed in out/fulltext/missing.txt.
 
-    ../sigir2027/bench/.venv/bin/python fetch_fulltext.py out/fulltext_want.parquet out/fulltext
+    ../eval/bench/.venv/bin/python fetch_fulltext.py out/fulltext_want.parquet out/fulltext
 """
 import asyncio
 import glob

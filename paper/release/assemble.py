@@ -10,7 +10,7 @@
                         (organism column) and a `method` column
   entities_pubtator.parquet, links.parquet  copied
 
-    ../sigir2027/bench/.venv/bin/python assemble.py dist
+    ../eval/bench/.venv/bin/python assemble.py dist
 """
 import os
 import sys

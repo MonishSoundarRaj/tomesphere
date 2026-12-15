@@ -1,6 +1,6 @@
 """Writes dist/SHA256SUMS for every Parquet file in dist/ (also done at the end of package.py).
 
-    ../sigir2027/bench/.venv/bin/python sums.py dist
+    ../eval/bench/.venv/bin/python sums.py dist
 """
 import glob
 import hashlib

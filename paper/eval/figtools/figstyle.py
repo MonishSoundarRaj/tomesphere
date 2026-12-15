@@ -1,4 +1,4 @@
-"""Shared figure helper for the ICML figures (2026-12-15)."""
+"""Shared figure helper for the figures (2026-12-15)."""
 
 
 def left_titles(fig):

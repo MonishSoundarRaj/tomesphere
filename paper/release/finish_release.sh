@@ -2,7 +2,7 @@
 # Runs after the PMC fetch and the NLM fill-in: citation graph, then the final layout of dist/.
 # The NLM fill-in starts up to 30 s after the PMC fetch ends, hence the pause between the two waits.
 cd "$(dirname "$0")"
-PY=../sigir2027/bench/.venv/bin/python
+PY=../eval/bench/.venv/bin/python
 while pgrep -f 'fetch_fulltext.py out/fulltext_want_pmc' >/dev/null; do sleep 60; done
 sleep 120
 while pgrep -f 'fetch_pmc_xml.py' >/dev/null; do sleep 60; done

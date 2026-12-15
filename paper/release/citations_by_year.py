@@ -1,10 +1,10 @@
-"""Citation edges by the citing paper's year and domain, and where each edge comes from (2026-12-15), for the ICML
+"""Citation edges by the citing paper's year and domain, and where each edge comes from (2026-12-15), for the
 appendix figure on citations that only the parsed reference lists hold.
 
 An edge is "OpenAlex" if OpenAlex lists it (whether or not our reference parsing also finds it) and "parsed only" if
 only our resolved reference lists hold it, as in count_release.py (gaps.edges_in_openalex, edges_only_references).
 
-    ../sigir2027/bench/.venv/bin/python citations_by_year.py      # writes logs/citations_by_year.json
+    ../eval/bench/.venv/bin/python citations_by_year.py      # writes logs/citations_by_year.json
 """
 import json
 import os

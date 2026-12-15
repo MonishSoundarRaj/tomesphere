@@ -1,11 +1,11 @@
-"""Figure 1 of the ICML version (written 2026-12-12, synced with ../sigir2027/tools/teaser.py 2026-12-14): figures/teaser.pdf and .png.
+"""Figure 1 of the paper (written 2026-12-12, synced with ../eval/tools/teaser.py 2026-12-14): figures/teaser.pdf and .png.
 
   (a) biomedical cite F1 per model, Europe PMC against our tools with full-text search
       (from tables/tomebench.tex, written by bench/tomebench/paper_table.py)
   (b) reading accuracy with Inspect's 16 KiB cap and with paging, per model and tool set
-      (from ../sigir2027/bench/logs/diag/read_offset_check.txt, lanes *_fta and *_openc, all 300 questions)
+      (from ../eval/bench/logs/diag/read_offset_check.txt, lanes *_fta and *_openc, all 300 questions)
 
-    ../sigir2027/bench/.venv/bin/python tools/teaser.py
+    ../eval/bench/.venv/bin/python tools/teaser.py
 
 The numbers are copied from those two files; update them here if the runs change.
 Colours and markers as in bench/tomebench/paper_figures.py: blue circle = our tools, orange square = Europe PMC.
@@ -21,7 +21,7 @@ from figstyle import left_titles  # noqa: E402
 FIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "figures")
 BLUE, ORANGE = "#2a78d6", "#eb6834"
 INK, INK2, GRID, LINK = "#0b0b0b", "#52514e", "#e4e3df", "#b9b8b2"
-TEXT_W = 6.75  # inches: ICML text width
+TEXT_W = 6.75  # inches: text width of the two-column layout
 
 plt.rcParams.update({"font.family": "Helvetica", "font.size": 7, "axes.titlesize": 7.5, "xtick.labelsize": 6.5,
                      "ytick.labelsize": 6.5, "legend.fontsize": 6.5, "axes.edgecolor": GRID, "axes.linewidth": 0.6,

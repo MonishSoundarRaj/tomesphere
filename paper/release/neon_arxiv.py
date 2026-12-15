@@ -3,8 +3,8 @@ papers, which exist only in the live database (the biomedical ones are
 in the backup). Fetched by primary key in batches of 5,000 ids from arxiv.csv.gz, so the live site
 sees index lookups, not a table scan. Resumable: batches already in OUT are skipped.
 
-    ../sigir2027/bench/.venv/bin/python neon_arxiv.py raw/arxiv_openalex.jsonl
-    ../sigir2027/bench/.venv/bin/python neon_arxiv.py raw/arxiv_links.jsonl links   # code, models, reviews, videos...
+    ../eval/bench/.venv/bin/python neon_arxiv.py raw/arxiv_openalex.jsonl
+    ../eval/bench/.venv/bin/python neon_arxiv.py raw/arxiv_links.jsonl links   # code, models, reviews, videos...
 """
 import csv
 import gzip
@@ -18,7 +18,7 @@ import certifi
 import psycopg
 
 csv.field_size_limit(1 << 30)
-SRC = "../sigir2027/bench/data/abstracts/arxiv.csv.gz"
+SRC = "../eval/bench/data/abstracts/arxiv.csv.gz"
 COLS = ["id", "openalex_id", "doi", "citation_count", "is_retracted", "language", "primary_topic", "topics", "keywords",
         "tldr", "contribution", "findings", "paper_type", "referenced_works"]
 # arXiv-only fields from the 2024 merge (Papers with Code, Hugging Face, OpenReview, DBLP, videos) and the map

@@ -6,7 +6,7 @@ nct_ids / pdb_ids columns, which miss ids in tables and Markdown links, and have
   PDB                 a 4-character id (digit 1-9 + 3 letters or digits) within 100 characters of "PDB",
                       "Protein Data Bank", "RCSB" or "wwPDB", or written as a link to itself ([1BNA](1BNA))
 
-    ../sigir2027/bench/.venv/bin/python -u text_links.py dist out/links_text.parquet
+    ../eval/bench/.venv/bin/python -u text_links.py dist out/links_text.parquet
 Writes the text links (id, kind, target) and prints how they compare with the released links (dist/links until
 2026-11-26, now out/links_v1_released).
 """

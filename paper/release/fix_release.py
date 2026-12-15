@@ -4,7 +4,7 @@
   - make figure links in body_md relative (figures/pmc/PMC…/x.jpg), so rendering the text never fetches images
     from tomesphere.com; the release has no images
 
-    ../sigir2027/bench/.venv/bin/python -u fix_release.py dist
+    ../eval/bench/.venv/bin/python -u fix_release.py dist
 """
 import csv
 import glob

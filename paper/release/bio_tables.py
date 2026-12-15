@@ -6,7 +6,7 @@
   links.parquet         id, kind, target: ClinicalTrials.gov, PDB and COD ids found in the text and kept
                         only if the authority lists them, and Zenodo records related to the paper
 
-    ../sigir2027/bench/.venv/bin/python bio_tables.py out/
+    ../eval/bench/.venv/bin/python bio_tables.py out/
 """
 import sys
 

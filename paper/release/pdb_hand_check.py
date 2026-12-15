@@ -6,7 +6,7 @@ whether a paper cites the PDB entry. Replaces the samples Claude read (main.tex,
   B  every PDB registry gold paper (v2) without a cue near the mention (tomebench/pdb_gold_audit.py: loose or none),
      which gold_v3.py decided by reading; Claude's decisions go to the items file only, not the page
 
-    ../sigir2027/bench/.venv/bin/python pdb_hand_check.py
+    ../eval/bench/.venv/bin/python pdb_hand_check.py
 Writes logs/pdb_hand_check_items.jsonl and logs/pdb_hand_check.html (open it; Export saves the marks as a CSV).
 """
 import glob
@@ -22,8 +22,8 @@ import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIST, OUT = f"{HERE}/dist", f"{HERE}/out"
-TB = os.path.abspath(f"{HERE}/../sigir2027/bench/data/tomebench")
-sys.path.insert(0, os.path.abspath(f"{HERE}/../sigir2027/bench/tomebench"))
+TB = os.path.abspath(f"{HERE}/../eval/bench/data/tomebench")
+sys.path.insert(0, os.path.abspath(f"{HERE}/../eval/bench/tomebench"))
 from gold_v3 import CITES  # noqa: E402
 
 

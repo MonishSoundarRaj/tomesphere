@@ -2,7 +2,7 @@
 librarian-bots/arxiv-metadata-snapshot of 2026-10-27): authors, DOI, journal reference, categories,
 license, and the date of the first version (the database keeps the latest version's date).
 
-    ../sigir2027/bench/.venv/bin/python arxiv_table.py raw/arxiv_papers.parquet
+    ../eval/bench/.venv/bin/python arxiv_table.py raw/arxiv_papers.parquet
 """
 import sys
 
@@ -12,7 +12,7 @@ con = duckdb.connect()
 con.sql("""
 create table ours as
 select column0 as id, column1 as title, column2 as abstract, column4 as db_date
-from read_csv('../sigir2027/bench/data/abstracts/arxiv.csv.gz', header=false, quote='"', escape='"', max_line_size=100000000)
+from read_csv('../eval/bench/data/abstracts/arxiv.csv.gz', header=false, quote='"', escape='"', max_line_size=100000000)
 """)
 # the mirror repeats 93 ids; keep the most recently updated record
 con.sql("create table meta as select * from 'raw/arxiv_meta/*.parquet' qualify row_number() over (partition by id order by update_date desc) = 1")

@@ -3,7 +3,7 @@
 Every number quoted in the paper, the dataset card, the GitHub README, Kaggle or a post should come from here.
 "Full text" means a non-empty body_md; rows without one are scanned or abstract-only records.
 
-    ../sigir2027/bench/.venv/bin/python count_release.py      # from paper/release, a few minutes (reads every body)
+    ../eval/bench/.venv/bin/python count_release.py      # from paper/release, a few minutes (reads every body)
 """
 import json
 import os

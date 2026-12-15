@@ -9,7 +9,7 @@ False-match patterns (on the text around the mention): ends in an amino-acid cod
 (1q21.1, 3q26.3); follows Fig. / Figure / Table; an antibody clone or reagent nearby (anti-, clone, antibody, agar).
 Blocked ids: at least 20 released-only links across the corpus and under 10% of them with evidence (1THE, 9E10, 7H10 ...).
 
-    ../sigir2027/bench/.venv/bin/python pdb_link_fix.py [sample]
+    ../eval/bench/.venv/bin/python pdb_link_fix.py [sample]
 Writes out/pdb_link_keep.parquet (id, target, keep, why); with "sample", prints random kept and dropped "none" links.
 """
 import re

@@ -2,7 +2,7 @@
 every column as text, exactly as COPY wrote it (arrays and JSON still in Postgres text form).
 Later steps parse the columns they need; this only moves the data out of the dump format once.
 
-    ../sigir2027/bench/.venv/bin/python dump_to_parquet.py ../sigir2027/bench/data/abstracts/papers_load.dump raw/bio_papers_load.parquet
+    ../eval/bench/.venv/bin/python dump_to_parquet.py ../eval/bench/data/abstracts/papers_load.dump raw/bio_papers_load.parquet
 """
 import io
 import re

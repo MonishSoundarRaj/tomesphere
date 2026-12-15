@@ -5,7 +5,7 @@ with our own parser (pipeline-scripts/parsers/jats-to-content.py), so the rows m
 Writes out/fulltext/<tier>/part-nlm-NNNNN.parquet. Resumable: ids in those shards are skipped;
 failures go to out/fulltext/missing_nlm.txt.
 
-    ../sigir2027/bench/.venv/bin/python fetch_pmc_xml.py out/fulltext_want_pmc.parquet out/fulltext
+    ../eval/bench/.venv/bin/python fetch_pmc_xml.py out/fulltext_want_pmc.parquet out/fulltext
 """
 import glob
 import importlib.util

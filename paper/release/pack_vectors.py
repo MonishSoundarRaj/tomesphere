@@ -1,7 +1,7 @@
 """Paper vectors as Parquet shards of 500,000 rows: id, vector (fixed-size list of float16).
 
-    ../sigir2027/bench/.venv/bin/python pack_vectors.py ../sigir2027/bench/data/m3/vectors.npy ../sigir2027/bench/data/m3/ids.txt dist/vectors_bge_m3
-    ../sigir2027/bench/.venv/bin/python pack_vectors.py raw/specter2/all_emb_f16.npy raw/specter2/all_ids.txt dist/vectors_specter2
+    ../eval/bench/.venv/bin/python pack_vectors.py ../eval/bench/data/m3/vectors.npy ../eval/bench/data/m3/ids.txt dist/vectors_bge_m3
+    ../eval/bench/.venv/bin/python pack_vectors.py raw/specter2/all_emb_f16.npy raw/specter2/all_ids.txt dist/vectors_specter2
 """
 import os
 import sys

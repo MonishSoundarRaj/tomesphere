@@ -2,7 +2,7 @@
 context-checked full-text links (out/links_text.parquet, text_links.py) do not have. The released table took PDB ids
 from the live database's column, filled without a context check, so it holds strings shaped like PDB ids: "Fig. 1The
 ...", "6His", antibody clones (9E10, 2G12), Middlebrook 7H10, 2xYT medium, CYP2C19, 7-AAD (found 2026-11-24 in the
-benchmark's gold, sigir2027/bench/tomebench/gold_v3.py).
+benchmark's gold, eval/bench/tomebench/gold_v3.py).
 
 For each such (paper, id), from the paper's full text (or title + abstract when there is none), the first that holds:
   absent     no standalone mention (no letter, digit or hyphen next to it): "CYP2C19", "145-2C11"
@@ -15,7 +15,7 @@ For each such (paper, id), from the paper's full text (or title + abstract when 
   table      a table cell holding just the id, with no cue in the table
   none       a standalone mention with none of these
 
-    ../sigir2027/bench/.venv/bin/python -u pdb_link_audit.py | tee logs/pdb_link_audit.txt
+    ../eval/bench/.venv/bin/python -u pdb_link_audit.py | tee logs/pdb_link_audit.txt
 Writes out/pdb_link_audit.parquet (id, target, label, case, snippet). Goes file by file (DuckDB over all full text in
 one query spilled 146 GB before).
 """

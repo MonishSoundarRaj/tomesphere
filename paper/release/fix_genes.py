@@ -13,7 +13,7 @@ For each mention, within each of those organisms:
 If several organisms match, the one the abstract names first wins; a mention with no match in any of
 the paper's organisms is dropped.
 
-    ../sigir2027/bench/.venv/bin/python fix_genes.py out/entities_llm.parquet out/genes_fixed.parquet
+    ../eval/bench/.venv/bin/python fix_genes.py out/entities_llm.parquet out/genes_fixed.parquet
 """
 import sys
 import unicodedata

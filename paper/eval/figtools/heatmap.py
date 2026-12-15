@@ -1,10 +1,10 @@
-"""Appendix figure of the ICML version (written 2026-12-15): every find-all question against every main run,
+"""Appendix figure of the paper (written 2026-12-15): every find-all question against every main run,
 figures/heatmap.pdf. One column per question, sorted by mean F1 over the runs (hardest on the right); one row per
 model and tool set; colour: the question's F1 in that run. Each question of the hard subset
 (data/tomebench/hard_subset.json: questions that at most one of Claude, DeepSeek, GLM and Qwen answers exactly with
 full text) gets a tick above its column.
 
-    cd ../sigir2027/bench && .venv/bin/python ../../icml2027/tools/heatmap.py
+    cd ../eval/bench && .venv/bin/python ../figtools/heatmap.py
 """
 import json
 import os
@@ -19,7 +19,7 @@ from figstyle import left_titles  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.abspath(f"{HERE}/../../sigir2027/bench/tomebench"))
+sys.path.insert(0, os.path.abspath(f"{HERE}/../../eval/bench/tomebench"))
 from paper_table import BIO, lane  # noqa: E402
 from report import DATA, best_log, per_question  # noqa: E402
 

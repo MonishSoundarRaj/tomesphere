@@ -2,8 +2,8 @@
 PMC from NLM's metadata (raw/pmc/licenses.jsonl), bioRxiv/medRxiv from api.biorxiv.org
 (raw/rxiv/licenses.jsonl, latest version), eLife and F1000Research under their publishers' CC BY.
 
-    ../sigir2027/bench/.venv/bin/python build_want.py out/fulltext_want_pmc.parquet pmc
-    ../sigir2027/bench/.venv/bin/python build_want.py out/fulltext_want_rest.parquet biorxiv medrxiv elife f1000
+    ../eval/bench/.venv/bin/python build_want.py out/fulltext_want_pmc.parquet pmc
+    ../eval/bench/.venv/bin/python build_want.py out/fulltext_want_rest.parquet biorxiv medrxiv elife f1000
 """
 import sys
 

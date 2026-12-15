@@ -1,10 +1,10 @@
-"""Papers and released full texts per field (2026-12-14), for the composition figure of the ICML paper.
+"""Papers and released full texts per field (2026-12-14), for the composition figure of the paper.
 
 Biomedical papers are grouped by their OpenAlex field (`papers.field`); arXiv papers by the archive of their primary
 category (`categories[1]`), since 1.35M of them have no OpenAlex field. Full text means a non-empty body_md, as in
 count_release.py.
 
-    ../sigir2027/bench/.venv/bin/python field_counts.py      # writes logs/field_counts.json
+    ../eval/bench/.venv/bin/python field_counts.py      # writes logs/field_counts.json
 """
 import json
 import os

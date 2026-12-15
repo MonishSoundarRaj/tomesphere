@@ -1,4 +1,4 @@
-"""Figure 3 of the ICML version (written 2026-12-14): what the snapshot and the benchmark cover, field by field,
+"""Figure 3 of the paper (written 2026-12-14): what the snapshot and the benchmark cover, field by field,
 figures/fields.pdf.
 
   left:  biomedical papers per OpenAlex field; arXiv papers per primary arXiv archive (1.35M arXiv papers have no
@@ -7,7 +7,7 @@ figures/fields.pdf.
   right: the benchmark's questions in each field, per family. A question belongs to the field most of its gold papers
          share (registry, cite) or to its source paper's field (reading).
 
-    cd ../sigir2027/bench && .venv/bin/python ../../icml2027/tools/fields.py
+    cd ../eval/bench && .venv/bin/python ../figtools/fields.py
 """
 import json
 import os
@@ -24,7 +24,7 @@ from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REL = os.path.abspath(f"{HERE}/../../release")
-sys.path.insert(0, os.path.abspath(f"{HERE}/../../sigir2027/bench/tomebench"))
+sys.path.insert(0, os.path.abspath(f"{HERE}/../../eval/bench/tomebench"))
 sys.path.insert(0, REL)
 from field_counts import ARXIV  # noqa: E402
 from report import DATA, gold_v3  # noqa: E402

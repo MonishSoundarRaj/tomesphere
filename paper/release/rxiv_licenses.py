@@ -2,7 +2,7 @@
 endpoint, swept month by month (100 records a page). Keeps doi, version, license, date and the
 published journal DOI. Months already in OUT are skipped, so the sweep can be resumed.
 
-    ../sigir2027/bench/.venv/bin/python rxiv_licenses.py raw/rxiv/licenses.jsonl
+    ../eval/bench/.venv/bin/python rxiv_licenses.py raw/rxiv/licenses.jsonl
 """
 import json
 import sys

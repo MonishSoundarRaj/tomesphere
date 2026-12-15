@@ -1,4 +1,4 @@
-"""Appendix figure of the ICML version (written 2026-12-15): where the evidence sits in the text the full-text tool
+"""Appendix figure of the paper (written 2026-12-15): where the evidence sits in the text the full-text tool
 returns, against what Inspect's 16 KiB cap on tool output lets an agent see, figures/deadzone.pdf.
 
 The tool returns "# title / id and license / body" (release/kit/tomesphere_mcp.py get_full_text), cut at 24,000
@@ -7,7 +7,7 @@ paper, sorted by length: grey, the paper's text; green, what a default call lets
 sentence of each reading question (a) and every mention of the record's identifier in each registry gold paper (b),
 green where the agent can see it and red where it cannot.
 
-    cd ../sigir2027/bench && .venv/bin/python ../../icml2027/tools/deadzone.py
+    cd ../eval/bench && .venv/bin/python ../figtools/deadzone.py
 Also prints the share of evidence hidden without paging and with paging (24,000-character pages, each cut the same way).
 """
 import json
@@ -23,7 +23,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 from figstyle import left_titles  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.abspath(f"{HERE}/../../sigir2027/bench/tomebench"))
+sys.path.insert(0, os.path.abspath(f"{HERE}/../../eval/bench/tomebench"))
 from report import DATA, gold_v3  # noqa: E402
 
 DIST = os.path.abspath(f"{HERE}/../../release/dist")

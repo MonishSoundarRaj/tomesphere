@@ -1,7 +1,7 @@
-"""Appendix figure of the ICML version (written 2026-12-15): the benchmark with one real question per family, shortened,
-figures/questions.pdf. The same content as ../sigir2027/figures/benchmark.excalidraw, drawn like the result figures.
+"""Appendix figure of the paper (written 2026-12-15): the benchmark with one real question per family, shortened,
+figures/questions.pdf. The same content as ../eval/figures/benchmark.excalidraw, drawn like the result figures.
 
-    cd ../sigir2027/bench && .venv/bin/python ../../icml2027/tools/questions.py
+    cd ../eval/bench && .venv/bin/python ../figtools/questions.py
 Question counts from the question files; window size from data/tomebench/window_ids.tsv (any id -> window paper).
 """
 import json
@@ -15,7 +15,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.abspath(f"{HERE}/../../sigir2027/bench/tomebench"))
+sys.path.insert(0, os.path.abspath(f"{HERE}/../../eval/bench/tomebench"))
 from report import DATA, gold_v3  # noqa: E402
 
 OUT = os.path.abspath(f"{HERE}/../figures/questions")

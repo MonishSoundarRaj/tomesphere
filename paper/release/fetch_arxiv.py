@@ -5,7 +5,7 @@ papers whose license allows it (licenses.py), the full text -> out/fulltext/<tie
 Resumable: ids already in out/arxiv_refs are skipped; ids with no record go to out/arxiv_missing*.txt.
 Parsing is CPU-bound, so the ids can be split over n processes (process k of n; own file names each).
 
-    ../sigir2027/bench/.venv/bin/python fetch_arxiv.py out [k n]
+    ../eval/bench/.venv/bin/python fetch_arxiv.py out [k n]
 """
 import asyncio
 import glob

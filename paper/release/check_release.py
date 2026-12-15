@@ -1,7 +1,7 @@
 """Pre-upload checks of dist/: (1) licenses, (2) email addresses, (3) loading every config the way the Hub
 will, (4) 20 random papers across tables and against the live site, (5) SHA256SUMS.
 
-    ../sigir2027/bench/.venv/bin/python -u check_release.py dist | tee logs/check_release.txt
+    ../eval/bench/.venv/bin/python -u check_release.py dist | tee logs/check_release.txt
 """
 import csv
 import glob

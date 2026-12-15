@@ -9,7 +9,7 @@
                            (R2 backup citation_edges2, 2026-09-01) and the OpenAlex reference list of
                            each arXiv paper (live database, 2026-11-20).
 
-    ../sigir2027/bench/.venv/bin/python arxiv_citation_tables.py out/
+    ../eval/bench/.venv/bin/python arxiv_citation_tables.py out/
 """
 import sys
 

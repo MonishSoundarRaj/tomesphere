@@ -1,12 +1,12 @@
-"""Figure 3 of the ICML version (written 2026-12-15): memory against tools, figures/memory.pdf.
+"""Figure 3 of the paper (written 2026-12-15): memory against tools, figures/memory.pdf.
 
 For DeepSeek V4.1 Flash, gpt-oss-120b and Gemma 4, the score with no tools (hollow) and with our tools (filled) on two
 older literature benchmarks and on the three families of the benchmark. The older benchmarks were run with the nine
 tools reading arXiv full text beyond the release (Appendix "The Tools on Older Benchmarks"); ours with the full-text
 tool set. Each benchmark keeps its own metric.
 
-    cd ../sigir2027/bench && .venv/bin/python ../../icml2027/tools/memory.py
-The numbers are copied from ../sigir2027/bench/RESULTS.md (CiteME, PaSa RealScholarQuery; "no tools -> with tools")
+    cd ../eval/bench && .venv/bin/python ../figtools/memory.py
+The numbers are copied from ../eval/bench/RESULTS.md (CiteME, PaSa RealScholarQuery; "no tools -> with tools")
 and tables/tomebench.tex (written by paper_table.py); update them here if the runs change.
 """
 import os
@@ -19,7 +19,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "figures", "memory")
 BLUE, GREY = "#2a78d6", "#8a8984"
 INK, INK2, GRID = "#0b0b0b", "#52514e", "#e4e3df"
-COL_W = 3.25  # inches: ICML column width
+COL_W = 3.25  # inches: column width
 
 MODELS = ["DeepSeek", "gpt-oss", "Gemma"]
 GROUPS = [  # (label, metric, ours?, {model: (no tools, with tools)})

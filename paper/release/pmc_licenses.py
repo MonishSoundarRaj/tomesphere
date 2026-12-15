@@ -10,7 +10,7 @@
 Resumable: ids already fetched are skipped; failed ones are retried, and readers keep the last
 record per id.
 
-    ../sigir2027/bench/.venv/bin/python pmc_licenses.py raw/pmc/licenses.jsonl
+    ../eval/bench/.venv/bin/python pmc_licenses.py raw/pmc/licenses.jsonl
 """
 import asyncio
 import csv

@@ -4,7 +4,7 @@ PMID) for the snapshot's papers. PMC papers get their PMID from NLM's PMC metada
 because curated tables also link reference papers to thousands of genes (one Gene Ontology paper has
 24.5M gene2pubmed rows).
 
-    ../sigir2027/bench/.venv/bin/python pubtator_table.py out/entities_pubtator.parquet
+    ../eval/bench/.venv/bin/python pubtator_table.py out/entities_pubtator.parquet
 """
 import sys
 

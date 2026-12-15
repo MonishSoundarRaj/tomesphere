@@ -3,7 +3,7 @@
   raw/registry_ids/nct_ids.txt   every ClinicalTrials.gov study (API v2, fields=NCTId, 1000 per page)
   raw/registry_ids/pdb_ids.txt   every current and removed PDB entry (RCSB holdings API)
 
-    ../sigir2027/bench/.venv/bin/python -u fetch_registry_ids.py
+    ../eval/bench/.venv/bin/python -u fetch_registry_ids.py
 """
 import os
 import time

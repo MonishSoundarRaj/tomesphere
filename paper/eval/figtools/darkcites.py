@@ -1,8 +1,8 @@
-"""Appendix figure of the ICML version (written 2026-12-15): citation edges that only our parsed reference lists hold,
+"""Appendix figure of the paper (written 2026-12-15): citation edges that only our parsed reference lists hold,
 by the citing paper's year, figures/darkcites.pdf. Data: release/logs/citations_by_year.json (citations_by_year.py),
 whose totals match counts.json (gaps.edges_in_openalex, gaps.edges_only_references).
 
-    cd ../sigir2027/bench && .venv/bin/python ../../icml2027/tools/darkcites.py
+    cd ../eval/bench && .venv/bin/python ../figtools/darkcites.py
 """
 import json
 import os

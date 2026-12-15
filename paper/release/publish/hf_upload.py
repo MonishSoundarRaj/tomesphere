@@ -1,7 +1,7 @@
 """Uploads dist/ to the Hugging Face Hub as a public dataset. Run only after the user says "post".
 
-    ../sigir2027/bench/.venv/bin/python publish/hf_upload.py ORG/tomesphere-v2026.08 --check   # nothing sent
-    ../sigir2027/bench/.venv/bin/python publish/hf_upload.py ORG/tomesphere-v2026.08 --code-url URL --doi DOI
+    ../eval/bench/.venv/bin/python publish/hf_upload.py ORG/tomesphere-v2026.08 --check   # nothing sent
+    ../eval/bench/.venv/bin/python publish/hf_upload.py ORG/tomesphere-v2026.08 --code-url URL --doi DOI
 
 Needs a write token for the org, stored by `hf auth login` (never printed here). The upload is resumable:
 run the same command again after an interruption.

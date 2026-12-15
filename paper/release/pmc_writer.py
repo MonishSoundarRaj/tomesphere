@@ -5,9 +5,9 @@ Nothing is fetched from NLM. Docs follow the live content/pmc/*.json fields; the
 images, so figures keep label and caption and body_md loses its figure image links. Resumable: ids in
 logs/pmc_upload_done.txt are skipped. Wrangler OAuth token and build key (.writer-key) never printed.
 
-    ../sigir2027/bench/.venv/bin/python pmc_writer.py deploy
-    ../sigir2027/bench/.venv/bin/python pmc_writer.py upload [--limit N] [--ids PMC1,PMC2] [--threads 8]
-    ../sigir2027/bench/.venv/bin/python pmc_writer.py delete
+    ../eval/bench/.venv/bin/python pmc_writer.py deploy
+    ../eval/bench/.venv/bin/python pmc_writer.py upload [--limit N] [--ids PMC1,PMC2] [--threads 8]
+    ../eval/bench/.venv/bin/python pmc_writer.py delete
 """
 import argparse
 import gzip
