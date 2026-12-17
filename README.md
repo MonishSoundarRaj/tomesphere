@@ -16,6 +16,8 @@ what those tools let an agent find.
 |---|---|
 | Data (Parquet, 140 GB, and a 10,000-paper sample) | [Hugging Face](https://huggingface.co/datasets/MonishSoundarRaj1/tomesphere-v2026.08), DOI [10.57967/hf/12421](https://doi.org/10.57967/hf/12421) |
 | Same files on Kaggle | [Kaggle mirror](https://www.kaggle.com/datasets/monishsoundarraj/tomesphere-v2026-08), with a [quickstart notebook](https://www.kaggle.com/code/monishsoundarraj/tomesphere-quickstart) |
+| TomeBench questions | [Hugging Face](https://huggingface.co/datasets/MonishSoundarRaj1/tomebench) |
+| Try it in the browser | [Tomesphere Search](https://huggingface.co/spaces/MonishSoundarRaj1/tomesphere-search) |
 | Hosted MCP endpoint (free, no account) | `https://mcp.tomesphere.com/api/mcp` |
 | Website | [tomesphere.com](https://tomesphere.com) |
 
