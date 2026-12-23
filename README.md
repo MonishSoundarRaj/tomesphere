@@ -14,6 +14,7 @@ what those tools let an agent find.
 
 | | |
 |---|---|
+| Paper (preprint, 20 pages) | [Tomesphere and TomeBench: Measuring What Literature Agents Need from Their Tools](https://tomesphere.com/research/tomebench) ([PDF](https://tomesphere.com/research/tomesphere-tomebench.pdf)) |
 | Data (Parquet, 140 GB, and a 10,000-paper sample) | [Hugging Face](https://huggingface.co/datasets/MonishSoundarRaj1/tomesphere-v2026.08), DOI [10.57967/hf/12421](https://doi.org/10.57967/hf/12421) |
 | Same files on Kaggle | [Kaggle mirror](https://www.kaggle.com/datasets/monishsoundarraj/tomesphere-v2026-08), with a [quickstart notebook](https://www.kaggle.com/code/monishsoundarraj/tomesphere-quickstart) |
 | TomeBench questions | [Hugging Face](https://huggingface.co/datasets/MonishSoundarRaj1/tomebench) |
@@ -80,6 +81,21 @@ Paths in the second column are relative to `paper/eval/bench/`.
 Code: Apache 2.0. Our data layers: ODC-By 1.0; each paper's text keeps its own license, listed per row in the dataset.
 
 ## Citation
+
+The paper:
+
+```bibtex
+@misc{soundarraj2026tomebench,
+  title        = {Tomesphere and TomeBench: Measuring What Literature Agents Need from Their Tools},
+  author       = {Soundar Raj, Monish},
+  year         = {2026},
+  month        = dec,
+  note         = {Preprint},
+  howpublished = {\url{https://tomesphere.com/research/tomebench}}
+}
+```
+
+The dataset:
 
 ```bibtex
 @misc{soundarraj2026tomesphere,
