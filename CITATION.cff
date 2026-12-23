@@ -12,9 +12,13 @@ authors:
     orcid: "https://orcid.org/0009-0005-9184-5387"
 preferred-citation:
   type: article
-  title: "Tomesphere: Open Tools over 8.6M Papers and 5.7M Full Texts for Literature Agents"
+  title: "Tomesphere and TomeBench: Measuring What Literature Agents Need from Their Tools"
   authors:
     - family-names: "Soundar Raj"
       given-names: Monish
-  journal: "arXiv preprint"
+      orcid: "https://orcid.org/0009-0005-9184-5387"
+  journal: "alphaXiv preprint"
+  doi: "10.83249/x74z-h983"
+  url: "https://www.alphaxiv.org/abs/2612.tomesphere-tomebench-literature-agent-tools"
   year: 2026
+  month: 12

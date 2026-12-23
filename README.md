@@ -1,7 +1,8 @@
 # Tomesphere and TomeBench
 
 [![Hugging Face dataset](https://img.shields.io/badge/%F0%9F%A4%97%20dataset-tomesphere--v2026.08-ffcc4d)](https://huggingface.co/datasets/MonishSoundarRaj1/tomesphere-v2026.08)
-[![DOI](https://img.shields.io/badge/DOI-10.57967%2Fhf%2F12421-blue)](https://doi.org/10.57967/hf/12421)
+[![Paper DOI](https://img.shields.io/badge/paper%20DOI-10.83249%2Fx74z--h983-blue)](https://doi.org/10.83249/x74z-h983)
+[![Data DOI](https://img.shields.io/badge/data%20DOI-10.57967%2Fhf%2F12421-blue)](https://doi.org/10.57967/hf/12421)
 [![Kaggle mirror](https://img.shields.io/badge/Kaggle-mirror-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/monishsoundarraj/tomesphere-v2026-08)
 [![MCP server](https://img.shields.io/badge/MCP-mcp.tomesphere.com-6f42c1)](https://mcp.tomesphere.com/api/mcp)
 [![Code: Apache 2.0](https://img.shields.io/badge/code-Apache%202.0-blue.svg)](LICENSE)
@@ -14,7 +15,7 @@ what those tools let an agent find.
 
 | | |
 |---|---|
-| Paper (preprint, 20 pages) | [Tomesphere and TomeBench: Measuring What Literature Agents Need from Their Tools](https://tomesphere.com/research/tomebench) ([PDF](https://tomesphere.com/research/tomesphere-tomebench.pdf)) |
+| Paper (preprint, 20 pages) | [Tomesphere and TomeBench: Measuring What Literature Agents Need from Their Tools](https://www.alphaxiv.org/abs/2612.tomesphere-tomebench-literature-agent-tools) on alphaXiv, DOI [10.83249/x74z-h983](https://doi.org/10.83249/x74z-h983); also on [tomesphere.com](https://tomesphere.com/research/tomebench) ([PDF](https://tomesphere.com/research/tomesphere-tomebench.pdf)) |
 | Data (Parquet, 140 GB, and a 10,000-paper sample) | [Hugging Face](https://huggingface.co/datasets/MonishSoundarRaj1/tomesphere-v2026.08), DOI [10.57967/hf/12421](https://doi.org/10.57967/hf/12421) |
 | Same files on Kaggle | [Kaggle mirror](https://www.kaggle.com/datasets/monishsoundarraj/tomesphere-v2026-08), with a [quickstart notebook](https://www.kaggle.com/code/monishsoundarraj/tomesphere-quickstart) |
 | TomeBench questions | [Hugging Face](https://huggingface.co/datasets/MonishSoundarRaj1/tomebench) |
@@ -90,8 +91,10 @@ The paper:
   author       = {Soundar Raj, Monish},
   year         = {2026},
   month        = dec,
-  note         = {Preprint},
-  howpublished = {\url{https://tomesphere.com/research/tomebench}}
+  publisher    = {alphaXiv},
+  doi          = {10.83249/x74z-h983},
+  url          = {https://www.alphaxiv.org/abs/2612.tomesphere-tomebench-literature-agent-tools},
+  note         = {Preprint}
 }
 ```
 
